@@ -25,7 +25,7 @@
 
 <style>
 body{margin:0;background:#FFFFFF}
-.snd{position:fixed;left:24px;bottom:24px;z-index:70;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:var(--tx);background:color-mix(in srgb,var(--sf) 82%,transparent);border:1px solid var(--ln);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 14px 30px -14px rgba(0,0,0,.45);transition:transform .35s var(--ease),border-color .3s,opacity .8s 1.4s}
+.snd{position:fixed;left:24px;bottom:24px;z-index:1000;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:var(--tx);background:color-mix(in srgb,var(--sf) 82%,transparent);border:1px solid var(--ln);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 14px 30px -14px rgba(0,0,0,.45);transition:transform .35s var(--ease),border-color .3s,opacity .8s 1.4s}
 .snd:hover{transform:scale(1.06);border-color:color-mix(in srgb,#8B6CFF 60%,transparent)}
 .snd>*{grid-area:1/1}
 .snd-bars{display:flex;align-items:flex-end;gap:3px;height:18px}
@@ -164,9 +164,9 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
 .root[data-theme="light"]{--brand:#854C1F}
 .logo-k{background:transparent!important;width:34px!important;height:40px!important;color:var(--brand)}
 .logo-k::before{display:none!important}
-.nav .logo{padding:6px 26px 6px 18px;gap:10px;min-height:54px}
+.nav .logo{padding:7px;gap:0;min-height:54px;min-width:54px;justify-content:center}
 .logo>span:not(.logo-k){font-family:Roboto,sans-serif;font-weight:400;font-size:21px;letter-spacing:.01em;line-height:1;background:linear-gradient(115deg,#8B6CFF,#FF4F9A 55%,#FFB547);-webkit-background-clip:text;background-clip:text;color:transparent;padding-top:6px}
-.nav .logo .logo-k{width:24px!important;height:34px!important}
+.nav .logo .logo-k{width:28px!important;height:40px!important}
 .intro-k path:nth-child(2){animation-delay:.35s}
 .intro-k path:nth-child(3){animation-delay:.6s}
 .intro-meta{position:absolute;left:48px;right:48px;bottom:40px;display:flex;justify-content:space-between;align-items:flex-end;transition:opacity .4s,transform .6s var(--ease2)}
@@ -410,7 +410,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
 .tc-lnk{color:inherit;text-decoration:none;border-bottom:1px solid transparent;transition:border-color .3s}
 .tc-lnk:hover{border-color:currentColor}
 @media (min-width:761px){
-.root .pn[data-cols="1"],.root .pn[data-cols="2"]{width:calc((min(1180px,86vw) - 88px) * var(--cols) / 3 + 88px)}
+.root .pn[data-cols="1"],.root .pn[data-cols="2"]{width:calc((min(1240px,88vw) - 88px) * var(--cols) / 3 + 88px)}
 .root .pn[data-cols="1"] .pgrid,.root .pn[data-cols="2"] .pgrid{grid-template-columns:repeat(var(--cols),minmax(0,1fr))}
 }
 @media (min-width:761px) and (max-width:1020px){.root .pn[data-cols="1"],.root .pn[data-cols="2"]{width:calc((90vw - 52px) * var(--cols) / 3 + 52px)}}
@@ -448,7 +448,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
 .hint b{display:none;width:60px;height:1px;background:var(--grad);position:relative;overflow:hidden}
 .hint b::after{content:"";position:absolute;inset:0;background:#F4F1EA;animation:sweep 1.8s var(--ease) infinite}
 @keyframes sweep{0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
-.pn{flex:none;position:relative;width:min(1180px,86vw);height:var(--ph,min(100%,720px));border-radius:30px;background:var(--sf);border:1px solid var(--ln);padding:44px;display:flex;flex-direction:column;gap:30px;overflow:hidden;isolation:isolate}
+.pn{flex:none;position:relative;width:min(1240px,88vw);height:var(--ph,min(100%,720px));border-radius:30px;background:var(--sf);border:1px solid var(--ln);padding:44px;display:flex;flex-direction:column;gap:30px;overflow:hidden;isolation:isolate}
 .pn::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(700px circle at 92% -10%,color-mix(in srgb,var(--a) 26%,transparent),transparent 62%)}
 .pn-num{position:absolute;right:36px;top:-56px;z-index:-1;font-family:Roboto;font-weight:800;font-size:300px;line-height:1;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.5px rgba(244,241,234,.13);transform:translateX(calc(var(--px,0) * -220px));pointer-events:none}
 .pn-head{display:block;min-height:0}
@@ -609,9 +609,9 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
 .stk-in{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:center;height:auto;min-height:min(var(--ch,320px),340px);padding:clamp(28px,3.4vw,44px) clamp(28px,3.6vw,48px);border-radius:32px;background:var(--sf);border:1px solid var(--ln);overflow:hidden;isolation:isolate;transform-origin:50% 0;transform:scale(var(--sc,1));filter:brightness(var(--br,1));box-shadow:0 -20px 60px -30px rgba(0,0,0,.45);transition:border-color .4s}
 .stk-in::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(600px circle at 100% 0%,color-mix(in srgb,var(--a) 28%,transparent),transparent 60%)}
 .stk-in::after{content:"";position:absolute;left:48px;top:0;width:64px;height:4px;border-radius:0 0 4px 4px;background:var(--a)}
-.stk-in{grid-template-columns:minmax(0,1.4fr) minmax(0,.7fr)!important;grid-template-rows:auto auto;column-gap:clamp(20px,3vw,40px)!important;grid-template-areas:"l i" "r i";align-items:start!important;row-gap:24px!important}
+.stk-in{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)!important;grid-template-rows:auto auto;column-gap:clamp(20px,3vw,40px)!important;grid-template-areas:"l i" "r i";align-items:start!important;row-gap:24px!important}
 .stk-l{grid-area:l}.stk-r{grid-area:r}
-.stk-img{grid-area:i;margin:0;position:relative;align-self:center;width:100%;aspect-ratio:4/3;max-height:230px;min-height:0;border-radius:20px;overflow:hidden;background:color-mix(in srgb,var(--a) 10%,var(--sf2));border:1px dashed color-mix(in srgb,var(--a) 45%,transparent);display:grid;place-items:center;transition:transform .6s var(--ease)}
+.stk-img{grid-area:i;margin:0;position:relative;align-self:center;width:100%;aspect-ratio:4/3;max-height:330px;min-height:0;border-radius:20px;overflow:hidden;background:color-mix(in srgb,var(--a) 10%,var(--sf2));border:1px dashed color-mix(in srgb,var(--a) 45%,transparent);display:grid;place-items:center;transition:transform .6s var(--ease)}
 .stk-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
 .stk-c:hover .stk-img img{transform:scale(1.05)}
 .stk-ph{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;color:var(--mu)}
@@ -626,8 +626,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
 .exw .stk-in.c1 .stk-s span{font-size:12.5px;padding:6px 11px}
 .exw .stk-in.c1 .stk-logo{height:32px;margin-bottom:8px}
 .exw .stk-in.c1 .stk-r small{margin-bottom:8px}
-.exw .stk-in.c2 .stk-l p,.exw .stk-in.c2 .stk-img{display:none}
-.exw .stk-in.c2{grid-template-columns:minmax(0,1fr)!important;grid-template-areas:"l" "r"!important;grid-template-rows:auto auto!important;row-gap:14px!important}
+.exw .stk-in.c2{grid-template-columns:minmax(0,1fr)!important;grid-template-areas:"l" "i" "r"!important;grid-template-rows:auto auto auto!important;row-gap:14px!important}
 .exw .stk-in.c3 .stk-from{display:none}
 .exw .stk-in.c3 .stk-s span{font-size:12px;padding:4px 9px}
 .exw .stk-in.c3 .stk-l h3{font-size:20px}
@@ -677,8 +676,8 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
 .exw .stk{position:relative;flex:1 1 auto;min-height:0;width:100%;max-width:1180px;margin:0 auto!important;padding:0!important;gap:0!important;display:block}
 .exw .stk-c{position:absolute!important;left:0;right:0;top:0!important;will-change:transform}
 .exw .stk-in{min-height:0!important;max-height:var(--cmax,none);height:var(--ceq,auto);overflow:hidden}
-@media (max-width:760px){.exs{padding:84px 16px 16px}.exw .ex .h2{font-size:28px}.exw .stk-img{display:none}.exw .stk-in{grid-template-areas:"l" "r"!important;grid-template-rows:auto auto!important}.exw .stk-logo{height:38px}}
-@media (max-height:720px) and (min-width:761px){.exw .stk-img{max-height:150px}.exw .stk-l p{font-size:15px}.exw .stk-l h3{font-size:28px}}
+@media (max-width:760px){.exs{padding:84px 16px 16px}.exw .ex .h2{font-size:28px}.exw .stk-logo{height:38px}}
+@media (max-height:720px) and (min-width:761px){.exw .stk-img{max-height:210px}.exw .stk-l p{font-size:15px}.exw .stk-l h3{font-size:28px}}
 
 /* ===== testimonials ===== */
 .tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:64px}
@@ -917,7 +916,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
 .cs-live .pc-live-bar{height:30px}
 @media (prefers-reduced-motion:reduce){.pc-live-v img{animation:none}}
 /* ===== case study header + tabs ===== */
-.ch-wrap{padding-top:56px!important;padding-bottom:40px!important}
+.ch-wrap{padding-top:32px!important;padding-bottom:40px!important}
 .ch{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:44px;align-items:stretch}
 .ch-thumb{position:relative;min-height:320px;height:100%;border-radius:22px;overflow:hidden;background:color-mix(in srgb,var(--a) 14%,var(--sf));border:1px solid var(--ln);box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
 .ch-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;transition:object-position 1.2s cubic-bezier(.2,.8,.2,1)}
@@ -938,7 +937,13 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
 .ch-b1{background:var(--tx);color:var(--bg)}
 .ch-b2{border:1.5px solid var(--tx)!important;color:var(--tx)}
 .ch-b1:hover,.ch-b2:hover{transform:translateY(-2px)}
-.ctabs{position:sticky;top:0;z-index:6;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);box-shadow:0 10px 24px -20px rgba(0,0,0,.4)}
+.cs-tb{position:sticky;top:0;z-index:7;width:100%;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--ln)}
+.cs-tb-in{max-width:1320px;margin:0 auto;height:60px;padding:0 6vw;display:flex;justify-content:flex-start;align-items:center;gap:16px;min-width:0}
+.cs-tb-back{flex:none;display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px 0 14px;border-radius:999px;border:1px solid var(--ln);background:var(--sf);color:var(--tx);font:500 15px/1 Roboto,sans-serif;cursor:pointer;transition:border-color .25s,transform .25s}
+.cs-tb-back:hover{border-color:color-mix(in srgb,var(--a) 60%,transparent);transform:translateX(-2px)}
+.cs-tb-t{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:500 15px/1.2 Roboto,sans-serif;color:var(--mu,#8C8796)}
+@media (max-width:760px){.cs-tb-in{height:56px;padding:0 16px}.cs-tb-back{height:40px;font-size:14px}}
+.ctabs{position:sticky;top:60px;z-index:6;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);box-shadow:0 10px 24px -20px rgba(0,0,0,.4)}
 .ctabs-in{max-width:1320px;margin:0 auto;padding:10px 6vw;display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none}
 .ctabs-in::-webkit-scrollbar{display:none}
 .ctab-back{flex:none;display:grid;place-items:center;width:42px;height:42px;margin-right:8px;border-radius:50%;border:1px solid var(--ln)!important;color:var(--tx)}
@@ -952,7 +957,8 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
 .cx-pane>.cx-s:first-child{border-top:0}
 .cx-scale{display:flex;flex-direction:column;gap:10px;margin-top:14px;padding:22px;border-radius:18px;border:1px solid var(--ln)}
 .cx-scale span{line-height:1.15;letter-spacing:-.01em}
-@media (max-width:760px){.ch{grid-template-columns:minmax(0,1fr);gap:24px}.ch-thumb{height:auto;min-height:0;aspect-ratio:4/3;max-width:420px}.ch-meta{gap:12px 24px}.ch-btns>*{flex:1 1 auto}.ctabs-in{padding:8px 16px}.ctab{padding:9px 14px;font-size:14px}.ch-wrap{padding-top:32px!important}}
+@media (max-width:760px){.ch{grid-template-columns:minmax(0,1fr);gap:24px}.ch-thumb{height:auto;min-height:0;aspect-ratio:4/3;max-width:420px}.ch-meta{gap:12px 24px}.ch-btns>*{flex:1 1 auto}.ctabs-in{padding:8px 16px}
+@media (max-width:760px){.ctabs{top:56px}}.ctab{padding:9px 14px;font-size:14px}.ch-wrap{padding-top:32px!important}}
 /* ===== core flow chart ===== */
 .fc{display:flex;align-items:stretch;gap:0;padding:26px 22px;border-radius:22px;border:1px solid var(--ln);background:radial-gradient(500px circle at 50% 0%,color-mix(in srgb,var(--a) 10%,transparent),transparent 70%),var(--sf)}
 .fc-term{flex:0 0 120px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:14px 12px;border-radius:40px;background:var(--tx);color:var(--bg);font-size:15px;font-weight:700;text-align:center}
@@ -1106,7 +1112,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
 .ly{position:relative;width:100%;max-width:480px;height:clamp(540px,72vh,680px);margin:0 auto;touch-action:pan-y}
 .ly-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:1}
 .ly-txt{font-family:Roboto,sans-serif;font-size:8.5px;font-weight:700;letter-spacing:2.2px;fill:#FFFFFF;dominant-baseline:central}
-.root .ly-card{position:absolute;left:0;top:0;width:270px;height:388px;padding:0;border:0;background:none;cursor:grab;touch-action:none;transform-origin:50% 0;perspective:1000px;z-index:2;will-change:transform}
+.root .ly-card{position:absolute;left:0;top:0;width:270px;height:388px;padding:0;border:0;background:none;cursor:grab;touch-action:pan-y;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;transform-origin:50% 0;perspective:1000px;z-index:2;will-change:transform}
 .root .ly-card:active{cursor:grabbing}
 .ly-in{position:relative;display:block;width:100%;height:100%;transform-style:preserve-3d}
 .ly-face{position:absolute;inset:0;display:flex;flex-direction:column;border-radius:18px;-webkit-backface-visibility:hidden;backface-visibility:hidden;overflow:hidden;box-shadow:0 34px 60px -22px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.1)}
@@ -1236,22 +1242,18 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
     <span class="snd-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
     <svg class="snd-off" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4V5z"></path><path d="M22 9l-6 6M16 9l6 6"></path></svg>
   </button>
-  <a class="wa" href="https://wa.me/917972038103?text=Hi%20Kanchan!%20I%20came%20across%20your%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20website%20for%20my%20business.%20Are%20you%20available%20for%20a%20quick%20chat%3F" target="_blank" rel="noopener" aria-label="Chat with Kanchan on WhatsApp" data-cursor="Chat">
-    <svg class="wa-ic" width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 4.2A11.8 11.8 0 0 0 5.8 21.9L4.2 27.8l6.1-1.6A11.8 11.8 0 1 0 16 4.2Z" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"></path><path transform="translate(10.4 10.4) scale(0.47)" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" fill="#fff"></path></svg>
-    <span class="wa-tip">Chat on WhatsApp</span>
-  </a>
 
   <!-- ========== NAV ========== -->
   <header class="nav">
     <a class="logo" href="#top" aria-label="Kanchan, back to top">
       <span class="logo-k"><svg width="22" height="32" viewBox="0 0 160 232" fill="url(#kbg)" aria-hidden="true"><rect x="0" y="0" width="50" height="232"></rect><polygon points="52,151 58,151 116,232 110,232"></polygon><polygon points="63,151 69,151 127,232 121,232"></polygon><polygon points="74,151 80,151 138,232 132,232"></polygon><polygon points="85,151 91,151 149,232 143,232"></polygon><circle cx="127" cy="117" r="26"></circle></svg></span>
-      <span>Kanchan</span>
     </a>
     <nav class="nav-links" aria-label="Main">
       <a class="{{nav.about}}" href="#about" aria-current="{{nav.aboutCur}}"><span>About</span><span aria-hidden="true">About</span></a>
       <a class="{{nav.work}}" href="#work" aria-current="{{nav.workCur}}"><span>Work</span><span aria-hidden="true">Work</span></a>
       <a class="{{nav.process}}" href="#process" aria-current="{{nav.processCur}}"><span>Process</span><span aria-hidden="true">Process</span></a>
       <a class="{{nav.experience}}" href="#experience" aria-current="{{nav.experienceCur}}"><span>Experience</span><span aria-hidden="true">Experience</span></a>
+      <a class="{{nav.contact}}" href="#contact" aria-current="{{nav.contactCur}}"><span>Contact</span><span aria-hidden="true">Contact</span></a>
     </nav>
     <div class="nav-r">
       <button type="button" class="rs-btn" onClick="{{openResume}}"><span class="roll rs-roll"><span>Resume</span><span aria-hidden="true">Resume</span></span></button>
@@ -1275,7 +1277,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
         <a href="#work" class="{{nav.mWork}}" onClick="{{closeMenu}}">Work <small>02</small></a>
         <a href="#process" class="{{nav.mProcess}}" onClick="{{closeMenu}}">Process <small>03</small></a>
         <a href="#experience" class="{{nav.mExperience}}" onClick="{{closeMenu}}">Experience <small>04</small></a>
-        <a href="#contact" class="{{nav.mContact}}" onClick="{{closeMenu}}">Get in touch <small>05</small></a>
+        <a href="#contact" class="{{nav.mContact}}" onClick="{{closeMenu}}">Contact <small>05</small></a>
         <button type="button" class="mm-rs" onClick="{{openResumeM}}">Resume <small>06</small></button>
       </nav>
       <div class="mmenu-foot">UI/UX &amp; Website Designer · India</div>
@@ -1411,7 +1413,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
               <sc-for list="{{ind.projects}}" as="p" hint-placeholder-count="3">
                 <button type="button" class="pc" data-cursor="Click to open" onClick="{{p.open}}" onMouseMove="{{spot}}" onMouseLeave="{{unspot}}" aria-label="View case study: {{p.name}}">
                   <span class="pc-shot">
-                    <sc-if value="{{p.hasShot}}" hint-placeholder-val="{{ false }}"><span class="pc-live"><span class="pc-live-bar"><i></i><i></i><i></i></span><span class="pc-live-v"><img src="{{p.shot}}" alt="{{p.name}} website" loading="lazy"></span></span></sc-if>
+                    <sc-if value="{{p.hasShot}}" hint-placeholder-val="{{ false }}"><span class="pc-live"><span class="pc-live-v"><img src="{{p.shot}}" alt="{{p.name}} website" loading="lazy"></span></span></sc-if>
                     <sc-if value="{{p.noShot}}" hint-placeholder-val="{{ true }}">
                     <span class="mock" style="--a: {{ind.a}}; --ms: 7.4px">
                       <span class="mock-bar"><i></i><i></i><i></i><span class="mock-url mock-url-e"></span></span>
@@ -1504,67 +1506,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
       </div>
     </div>
     <div class="stk" data-k="stk">
-      <article class="stk-c" style="--a: #8B6CFF; --i: 0">
-        <div class="stk-in">
-          <div class="stk-l">
-            <span class="stk-logo"><img src="img-61b061af.png" alt="Prashanthi Balamandira Trust logo" loading="lazy" decoding="async"></span>
-            <span class="stk-from">UI/UX Designer · Prashanthi Balamandira Trust, Bengaluru<span class="stk-when">Jul 2025 – Present</span></span>
-            <h3>Donation &amp; music apps for a global audience</h3>
-            <p>Designed mobile and web apps in Figma — a global donation app for worldwide donors and a spiritual music platform with Spotify-like features — working closely with developers to keep the experience consistent across platforms.</p>
-          </div>
-          <div class="stk-r">
-            <small>Skills gained</small>
-            <div class="stk-s"><span>Mobile &amp; web app design</span><span>Donation flows</span><span>Figma</span><span>Design consistency</span><span>Developer collaboration</span></div>
-          </div>
-          <figure class="stk-img"><img src="img-0a7fefaf.jpg" alt="Kanchan with the team at Prashanthi Balamandira Trust" style="object-position: 50% 30%" loading="lazy" decoding="async"></figure>
-        </div>
-      </article>
-      <article class="stk-c" style="--a: #FF4F9A; --i: 1">
-        <div class="stk-in">
-          <div class="stk-l">
-            <span class="stk-logo"><img src="img-38cc07c6.png" alt="Capgemini logo" loading="lazy" decoding="async"></span>
-            <span class="stk-from">Junior UX Designer · Capgemini, Mumbai<span class="stk-when">Nov 2024 – Jun 2025</span></span>
-            <h3>A futuristic physical store</h3>
-            <p>End-to-end UI/UX for a next-generation retail experience: an inventory dashboard, AR makeup and try-on mirrors, an AI digital concierge, kiosks, and a context-aware mobile app with a chatbot.</p>
-          </div>
-          <div class="stk-r">
-            <small>Skills gained</small>
-            <div class="stk-s"><span>Dashboard design</span><span>AR &amp; kiosk interfaces</span><span>Conversational UI</span><span>Adaptive mobile UX</span><span>Concept ideation</span></div>
-          </div>
-          <figure class="stk-img"><img src="img-41f9c8c4.jpg" alt="Kanchan with the UX team at Capgemini" style="object-position: 50% 40%" loading="lazy" decoding="async"></figure>
-        </div>
-      </article>
-      <article class="stk-c" style="--a: #FFB547; --i: 2">
-        <div class="stk-in">
-          <div class="stk-l">
-            <span class="stk-logo"><img src="img-dd8bdcf7.png" alt="PyxTech logo" loading="lazy" decoding="async"></span>
-            <span class="stk-from">UI Designer · PyxTech<span class="stk-when">Sep – Oct 2024</span></span>
-            <h3>A responsive corporate website</h3>
-            <p>Designed and delivered a fully responsive corporate website, built to international usability standards and consistent across desktops, laptops, tablets and smartphones.</p>
-          </div>
-          <div class="stk-r">
-            <small>Skills gained</small>
-            <div class="stk-s"><span>Responsive design</span><span>Website design</span><span>Usability</span><span>Accessibility</span></div>
-          </div>
-          <figure class="stk-img"><img src="img-8c5da2fa.jpg" alt="Kanchan with the PyxTech team" loading="lazy" decoding="async"></figure>
-        </div>
-      </article>
-      <article class="stk-c" style="--a: #3FD0B6; --i: 3">
-        <div class="stk-in">
-          <div class="stk-l">
-            <span class="stk-logo"><img src="img-d4d98b4b.png" alt="Dr. DY Patil University logo" loading="lazy" decoding="async"></span>
-            <span class="stk-from">Visual &amp; Graphic Designer · Dr. DY Patil University<span class="stk-when">Jun 2023 – Dec 2024</span></span>
-            <h3>Visual communication for events &amp; brand</h3>
-            <p>Internship and freelance work: social media creatives, event logos, posters, hoardings and promotional material that kept the brand consistent across digital and print.</p>
-          </div>
-          <div class="stk-r">
-            <small>Skills gained</small>
-            <div class="stk-s"><span>Social media design</span><span>Print design</span><span>Branding</span><span>Event promotion</span></div>
-          </div>
-          <figure class="stk-img"><img src="img-78fc8ae7.jpg" alt="Kanchan with the design team at Dr. DY Patil University" loading="lazy" decoding="async"></figure>
-        </div>
-      </article>
-      <article class="stk-c" style="--a: #6AAEFF; --i: 4">
+      <article class="stk-c" style="--a: #6AAEFF; --i: 0">
         <div class="stk-in">
           <div class="stk-l">
             <span class="stk-logo"><img src="img-77fdd041.png" alt="Pune University logo" loading="lazy" decoding="async"></span>
@@ -1579,7 +1521,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
           <figure class="stk-img"><img src="img-fbc7f2b5.jpg" alt="Kanchan receiving the Student of the Year 2024 award at Dr. D Y Patil Educational Complex, Akurdi, Pune" style="object-position: 45% 50%" loading="lazy" decoding="async"></figure>
         </div>
       </article>
-      <article class="stk-c" style="--a: #FF7AA8; --i: 5">
+      <article class="stk-c" style="--a: #FF7AA8; --i: 1">
         <div class="stk-in">
           <div class="stk-l">
             <span class="stk-logo"><img src="img-c9fd0300.png" alt="YOUXer institute logo" loading="lazy" decoding="async"></span>
@@ -1592,6 +1534,66 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
             <div class="stk-s"><span>Google UX Design</span><span>IBM Generative AI</span><span>Adobe UI/UX Fundamentals</span><span>Microsoft UX Design</span><span>Adobe UX for Social Good</span><span>Outskill Generative AI</span></div>
           </div>
           <figure class="stk-img"><img src="img-c71db05b.jpg" alt="Kanchan with fellow learners at YOUXer institute" style="object-position: 50% 35%" loading="lazy" decoding="async"></figure>
+        </div>
+      </article>
+      <article class="stk-c" style="--a: #3FD0B6; --i: 2">
+        <div class="stk-in">
+          <div class="stk-l">
+            <span class="stk-logo"><img src="img-d4d98b4b.png" alt="Dr. DY Patil University logo" loading="lazy" decoding="async"></span>
+            <span class="stk-from">Visual &amp; Graphic Designer · Dr. DY Patil University<span class="stk-when">Jun 2023 – Dec 2024</span></span>
+            <h3>Visual communication for events &amp; brand</h3>
+            <p>Internship and freelance work: social media creatives, event logos, posters, hoardings and promotional material that kept the brand consistent across digital and print.</p>
+          </div>
+          <div class="stk-r">
+            <small>Skills gained</small>
+            <div class="stk-s"><span>Social media design</span><span>Print design</span><span>Branding</span><span>Event promotion</span></div>
+          </div>
+          <figure class="stk-img"><img src="img-78fc8ae7.jpg" alt="Kanchan with the design team at Dr. DY Patil University" loading="lazy" decoding="async"></figure>
+        </div>
+      </article>
+      <article class="stk-c" style="--a: #FFB547; --i: 3">
+        <div class="stk-in">
+          <div class="stk-l">
+            <span class="stk-logo"><img src="img-dd8bdcf7.png" alt="PyxTech logo" loading="lazy" decoding="async"></span>
+            <span class="stk-from">UI Designer · PyxTech<span class="stk-when">Sep – Oct 2024</span></span>
+            <h3>A responsive corporate website</h3>
+            <p>Designed and delivered a fully responsive corporate website, built to international usability standards and consistent across desktops, laptops, tablets and smartphones.</p>
+          </div>
+          <div class="stk-r">
+            <small>Skills gained</small>
+            <div class="stk-s"><span>Responsive design</span><span>Website design</span><span>Usability</span><span>Accessibility</span></div>
+          </div>
+          <figure class="stk-img"><img src="img-8c5da2fa.jpg" alt="Kanchan with the PyxTech team" loading="lazy" decoding="async"></figure>
+        </div>
+      </article>
+      <article class="stk-c" style="--a: #FF4F9A; --i: 4">
+        <div class="stk-in">
+          <div class="stk-l">
+            <span class="stk-logo"><img src="img-38cc07c6.png" alt="Capgemini logo" loading="lazy" decoding="async"></span>
+            <span class="stk-from">Junior UX Designer · Capgemini, Mumbai<span class="stk-when">Nov 2024 – Jun 2025</span></span>
+            <h3>A futuristic physical store</h3>
+            <p>End-to-end UI/UX for a next-generation retail experience: an inventory dashboard, AR makeup and try-on mirrors, an AI digital concierge, kiosks, and a context-aware mobile app with a chatbot.</p>
+          </div>
+          <div class="stk-r">
+            <small>Skills gained</small>
+            <div class="stk-s"><span>Dashboard design</span><span>AR &amp; kiosk interfaces</span><span>Conversational UI</span><span>Adaptive mobile UX</span><span>Concept ideation</span></div>
+          </div>
+          <figure class="stk-img"><img src="img-41f9c8c4.jpg" alt="Kanchan with the UX team at Capgemini" style="object-position: 50% 40%" loading="lazy" decoding="async"></figure>
+        </div>
+      </article>
+      <article class="stk-c" style="--a: #8B6CFF; --i: 5">
+        <div class="stk-in">
+          <div class="stk-l">
+            <span class="stk-logo"><img src="img-61b061af.png" alt="Prashanthi Balamandira Trust logo" loading="lazy" decoding="async"></span>
+            <span class="stk-from">UI/UX Designer · Prashanthi Balamandira Trust, Bengaluru<span class="stk-when">Jul 2025 – Present</span></span>
+            <h3>Donation &amp; music apps for a global audience</h3>
+            <p>Designed mobile and web apps in Figma — a global donation app for worldwide donors and a spiritual music platform with Spotify-like features — working closely with developers to keep the experience consistent across platforms.</p>
+          </div>
+          <div class="stk-r">
+            <small>Skills gained</small>
+            <div class="stk-s"><span>Mobile &amp; web app design</span><span>Donation flows</span><span>Figma</span><span>Design consistency</span><span>Developer collaboration</span></div>
+          </div>
+          <figure class="stk-img"><img src="img-0a7fefaf.jpg" alt="Kanchan with the team at Prashanthi Balamandira Trust" style="object-position: 50% 30%" loading="lazy" decoding="async"></figure>
         </div>
       </article>
     </div>
@@ -1678,6 +1680,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
   <!-- ========== CASE STUDY OVERLAY ========== -->
   <sc-if value="{{caseOpen}}" hint-placeholder-val="{{ false }}">
     <div class="cs" data-k="cs" role="dialog" aria-modal="true" aria-label="Case study: {{cs.name}}" style="--a: {{cs.a}}">
+      <div class="cs-tb"><div class="cs-tb-in"><button type="button" class="cs-tb-back" onClick="{{closeCase}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg><span>Back to all work</span></button><span class="cs-tb-t">{{cs.name}}</span></div></div>
       <div class="cs-wrap ch-wrap">
         <header class="ch cs-a">
           <div class="ch-thumb">
@@ -1698,7 +1701,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
             <h1 class="ch-h">{{cs.name}}</h1>
             <p class="ch-p">{{cs.about1}}</p>
             <dl class="ch-meta">
-              <div><dt>Client</dt><dd>{{cs.name}}</dd></div>
+              <div><dt>Client</dt><dd>{{cs.client}}</dd></div>
               <div><dt>Role</dt><dd>UI/UX Designer</dd></div>
               <div><dt>Platform</dt><dd>{{cs.platShort}}</dd></div>
               <div><dt>Period</dt><dd>{{cs.period}}</dd></div>
@@ -1706,6 +1709,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
             <div class="ch-tags"><sc-for list="{{cs.chips}}" as="c" hint-placeholder-count="4"><span class="ch-tag">{{c.t}}</span></sc-for></div>
             <div class="ch-btns">
               <a class="ch-b1" href="{{cs.live}}" target="_blank" rel="noopener">{{cs.liveLabel}} →</a>
+              <sc-if value="{{cs.hasPdf}}" hint-placeholder-val="{{ false }}"><a class="ch-b2" href="{{cs.pdfShort}}" download="CLOVIZO_Top5_UX_Fixes.pdf">Top 5 fixes (PDF) ↓</a><a class="ch-b2" href="{{cs.pdfFull}}" download="CLOVIZO_Full_UX_Audit.pdf">Full audit (PDF) ↓</a></sc-if>
               <button type="button" class="ch-b2" onClick="{{closeCase}}">Back to all work</button>
             </div>
           </div>
@@ -1713,7 +1717,6 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
       </div>
       <nav class="ctabs" aria-label="Case study sections">
         <div class="ctabs-in">
-          <button type="button" class="ctab-back" onClick="{{closeCase}}" aria-label="Back to all work"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></button>
           <sc-for list="{{cs.tabs}}" as="tb" hint-placeholder-count="5"><button type="button" class="{{tb.cls}}" aria-pressed="{{tb.on}}" onClick="{{tb.go}}">{{tb.t}} <small>{{tb.c}}</small></button></sc-for>
         </div>
       </nav>
@@ -1811,7 +1814,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
         <div class="cs-stage cs-a" style="animation-delay: .25s">
           <sc-if value="{{isDesk}}" hint-placeholder-val="{{ true }}">
             <div class="cs-desk">
-              <sc-if value="{{cs.hasShot}}" hint-placeholder-val="{{ false }}"><div class="pc-live cs-live"><span class="pc-live-bar"><i></i><i></i><i></i><b>{{cs.liveHost}}</b></span><span class="pc-live-v"><img src="{{cs.shot}}" alt="{{cs.name}} website" loading="lazy" decoding="async"></span></div></sc-if>
+              <sc-if value="{{cs.hasShot}}" hint-placeholder-val="{{ false }}"><div class="pc-live cs-live"><span class="pc-live-v"><img src="{{cs.shot}}" alt="{{cs.name}} website" loading="lazy" decoding="async"></span></div></sc-if>
               <sc-if value="{{cs.noShot}}" hint-placeholder-val="{{ true }}">
               <div class="mock" style="--a: {{cs.a}}; --ms: 16px">
                 <span class="mock-bar"><i></i><i></i><i></i><span class="mock-url">{{cs.name}}</span></span>
@@ -1887,9 +1890,9 @@ class Component extends DCLogic {
       { id: 'health', no: '01', name: 'Healthcare & Wellness', goal: 'Find the right service and book a visit.', a: '#3FD0B6', cta: 'Book a visit',
         task: ['Land on the homepage', 'Find the right service', 'Book a visit'],
         projects: [
-          ['sanathana', 'Sanathana Vani', 'Client project', 'Timeless wisdom. Transformative listening.', 'A spiritual audio app and website with 5,000+ hours of discourses, devotional music and meditation across 20+ traditions.', 'Music app & website', 'https://www.sanathanavani.org/', 'img-907faa59.jpg'],
-          ['physio', 'Physiofit application', 'Case study', 'Feel better, faster.', 'A physiotherapy app that helps patients follow their recovery and book sessions.', 'Mobile app design'],
-          ['dental', 'Dental clinic', 'Concept project', 'Smile with confidence.', 'Making treatments, clinic hours and appointments easy to find.']] },
+          ['physio', 'Physiofit application', 'Case study', 'Recover at home. Ten calm minutes a day.', 'A home physiotherapy companion that guides daily exercise routines with calm, step-by-step sessions. The web demo is free to try, and store listings are coming soon.', 'Mobile app design', 'https://physiofit-tracker.vercel.app/', 'img-e15785f6.jpg'],
+          ['dental', 'Dental clinic', 'Concept project', 'Smile with confidence.', 'Making treatments, clinic hours and appointments easy to find.'],
+          ['celestia', 'Celestia Smiles', 'Live website', 'Every smile deserves to be designed with care.', 'A premium orthodontic and aesthetic dental studio site with services, a cost estimate calculator, testimonials and online consultation booking.', 'Dental studio website', 'https://celestia-smiles-tan.vercel.app/', 'img-6ad4ca16.jpg']] },
       { id: 'industrial', no: '02', name: 'Business & Industrial Services', goal: 'Understand the service and request a quote.', a: '#FFB547', cta: 'Request a quote',
         task: ['Land on the homepage', 'Understand the service', 'Request a quote'],
         projects: [
@@ -1900,19 +1903,20 @@ class Component extends DCLogic {
         task: ['Land on the homepage', 'Compare options', 'Make an enquiry'],
         projects: [
           ['tours', 'Travel website', 'Case study', 'Plan your next escape.', 'A travel website that makes it easy to explore destinations and plan a trip.', 'Website design'],
-          ['homestay', 'Boutique homestay', 'Concept project', 'Stay somewhere that feels like home.', 'Showing rooms, surroundings and availability in one scroll.']] },
+          ['stillwater', 'Stillwater', 'Live website', 'Find the right care. Feel like yourself again.', 'A wellness studio website bringing physiotherapy, massage, yoga, counselling and nutrition under one roof, with guided service finding and visit booking.', 'Wellness studio website', 'https://stillwater-wellness-website.vercel.app/', 'img-00720377.jpg'],
+          ['atelier', 'Atelier Nove', 'Live website', 'Interiors for the way you live.', 'An interior design studio site covering homes, kitchens, workplaces and hospitality, with services, featured projects and a quote request.', 'Interior design studio website', 'https://atelier-nove-website.vercel.app/', 'img-6509d44d.jpg']] },
       { id: 'retail', no: '04', name: 'Retail & Food', goal: 'Browse, choose and order with confidence.', a: '#FF7AA8', cta: 'Order now',
         task: ['Open the app', 'Browse and choose', 'Order with confidence'],
         projects: [
-          ['dabbewala', 'Dabbewala mobile app', 'Case study', 'Home-cooked meals, delivered.', 'A tiffin delivery app that makes ordering and tracking daily meals simple.', 'Mobile app design'],
+          ['dabbewala', 'Dabbewala', 'Case study', 'Ghar ka khana, roz.', 'A monthly subscription to a verified home cook within 2 km, for students and young professionals in Pune. One flat price paid on the 1st, daily pick-up, skips before 21:00, and a separate app for the cooks.', 'Mobile app UX case study', 'https://dabbewala-green.vercel.app/', 'img-5d8d9013.jpg'],
           ['foodapp', 'Food ordering app', 'Case study', 'Hungry? Sorted.', 'A food app designed to help people find a dish and order it in a few taps.', 'Mobile app design'],
-          ['futureretail', 'Futuristic retail store', 'Case study', 'Shopping, reimagined.', 'A case study on how technology can make the in-store shopping experience easier.', 'Retail experience design']] },
+          ['futureretail', 'OMNI smart store', 'Case study', 'The store that knows you.', 'A four-floor smart retail store for electronics, groceries, fashion and beauty, with an app that switches on as you walk in, checkout on every floor, aisle navigation, an AR mirror and smart lockers so you carry no bags.', 'Retail experience design', 'https://omni-store-six.vercel.app/', 'img-debf6182.jpg']] },
       { id: 'edu', no: '05', name: 'Education & Creative Learning', goal: 'Find the right course and understand how to join.', a: '#B79BFF', cta: 'Join a course',
         task: ['Land on the homepage', 'Find the right course', 'See how to join'],
         projects: [
-          ['music', 'Music academy', 'Concept project', 'Find your instrument.', 'Helping parents compare classes by age, instrument and timing.'],
-          ['designschool', 'Design school', 'Concept project', 'Learn by making.', 'Showing student work, course paths and how to apply.'],
-          ['coaching', 'Coaching institute', 'Concept project', 'A clear path to results.', 'Making batches, timings and admission steps easy to scan.']] }
+          ['sanathana', 'Sanathana Vani', 'Client project', 'Timeless wisdom. Transformative listening.', 'A spiritual audio app and website with 5,000+ hours of discourses, devotional music and meditation across 20+ traditions.', 'Music app & website', 'https://www.sanathanavani.org/', 'img-907faa59.jpg'],
+          ['clovizo', 'CLOVIZO UX audit', 'Case study', 'An audit of 107 findings, ranked by severity.', 'A UI/UX, accessibility and web standards audit of clovizo.com, an AI career-productivity platform. I tested 16 pages on desktop and mobile in both themes, then delivered a Top 5 fixes snapshot and a full 29-page report.', 'UX audit', 'https://clovizo.com/', 'img-ad0aab2e.jpg', 'Dec 2026'],
+          ['coaching', 'Side Hustle Atlas', 'Live website', 'Find the side hustle that fits your life.', 'A guide to 107 side hustles built for India. Answer six questions to see your best matches, explore paths by skill, including Gen AI and agentic AI work, and follow one clear step at a time, with realistic earnings and timelines.', 'Learning platform website', 'https://side-hustle-atlas.vercel.app/', 'img-871c33fa.jpg']] }
     ];
     const byId = {};
     const inds = raw.map((ind, k) => {
@@ -2002,14 +2006,24 @@ class Component extends DCLogic {
     };
     document.addEventListener('click', this._onClick);
     this._lyMove = (e) => {
-      if (!this._lyDrag) return;
+      if (!this._lyPress) return;
+      const moved = Math.hypot(e.clientX - this._lyStart.x, e.clientY - this._lyStart.y);
+      this._lyMoved = Math.max(this._lyMoved || 0, moved);
+      this._lyPtr = { x: e.clientX, y: e.clientY };
+      if (!this._lyDrag) {
+        /* finger moved before the long press finished: treat it as a scroll, not a grab */
+        if (moved > 10) { this._lyPress = false; clearTimeout(this._lyTimer); }
+        return;
+      }
       const stg = this.el('ly'); if (!stg) return;
       const r = stg.getBoundingClientRect();
       this._lyTx = e.clientX - r.left - this._lyOff.x;
       this._lyTy = e.clientY - r.top - this._lyOff.y;
-      this._lyMoved = Math.max(this._lyMoved || 0, Math.hypot(e.clientX - this._lyStart.x, e.clientY - this._lyStart.y));
     };
-    this._lyUp = () => { this._lyDrag = false; };
+    this._lyUp = () => {
+      this._lyPress = false; this._lyDrag = false; clearTimeout(this._lyTimer);
+      const c = this.el('lycard'); if (c) c.style.touchAction = 'pan-y';
+    };
     window.addEventListener('pointermove', this._lyMove);
     window.addEventListener('pointerup', this._lyUp);
     window.addEventListener('pointercancel', this._lyUp);
@@ -2593,7 +2607,7 @@ class Component extends DCLogic {
     const ii = Math.max(0, d.inds.findIndex((x) => x.id === ind.id));
     const nxt = d.inds[(ii + 1) % d.inds.length].projects[0];
     others.push({ name: nxt.name, hl: nxt.hl, a: nxt.ind.a, ind: nxt.ind.name, open: () => this.openCase(nxt.id) });
-    const res = { period: op.period || '[Add period]', live: op.live || '#', shot: op.shot || '', hasShot: !!op.shot, noShot: !op.shot, liveHost: (op.live || '').replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '') };
+    const res = { client: op.id === 'clovizo' ? 'CLOVIZO' : op.name, hasPdf: false, pdfShort: '', pdfFull: '', period: op.period || '[Add period]', live: op.live || '#', shot: op.shot || '', hasShot: !!op.shot, noShot: !op.shot, liveHost: (op.live || '').replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '') };
     if (op.id === 'chousalkar') {
       res.live = 'https://chousalkarindustries.com/';
       res.intro = 'Chousalkar Industries is an e-waste collection, sorting and recycling business in Ambajogai, Maharashtra, serving homes, offices, schools, clinics and factories across India.';
@@ -2618,6 +2632,35 @@ class Component extends DCLogic {
     } }));
     tabDefs.forEach((x) => { res['tab_' + x[0]] = cur === x[0]; });
     res.platShort = isApp ? 'Mobile app' : (kind.indexOf('retail') >= 0 ? 'In-store & app' : 'Web & mobile');
+    if (op.id === 'clovizo') {
+      res.intro = 'A UI/UX, accessibility and web standards audit of clovizo.com, delivered as a quick Top 5 fixes snapshot and a full report.';
+      res.liveLabel = 'Visit clovizo.com';
+      res.platShort = 'Web audit · Desktop & mobile';
+      res.hasPdf = true;
+      res.pdfShort = 'CLOVIZO_Top5_UX_Fixes.pdf';
+      res.pdfFull = 'CLOVIZO_Full_UX_Audit.pdf';
+      res.result = 'Two deliverables. A 7-page Top 5 fixes snapshot covering the quickest wins, and a 29-page full audit with 107 findings (4 critical, 22 high, 46 medium, 35 low), an overall score of 5.0/10, a scorecard for 13 areas, a prioritised roadmap, measured contrast replacements, proposed design tokens and a page inventory. Every finding has evidence from the live site, the standard it breaks and a concrete fix.';
+      t = Object.assign({}, t, {
+        about2: 'I reviewed the site the way a visitor would and then measured it: Home, the Work Log, Standup, Self-Appraisal, Appraisal Document and Salary Justification tools, Pricing, Guide, About, Contact, Privacy, Terms, Sign up, Log in, Forgot password and a missing URL. Desktop at 1536 px, mobile at 390 px with reflow checks at 320 and 360 px, in dark and light themes.',
+        brief: 'Find what stops visitors from trusting CLOVIZO and signing up, check the site against recognised standards, and hand the team a prioritised list of fixes they can act on straight away.',
+        aud: [['Founders', 'Need to know what is costing sign-ups'], ['Developers', 'Need exact, code-level fixes'], ['Designers', 'Need tokens and consistent components'], ['Marketing', 'Need clear offer, pricing and proof'], ['Visitors', 'Software engineers judging trust quickly'], ['Compliance', 'Privacy and accessibility obligations']],
+        scope: ['Top 5 UX fixes snapshot (7 pages)', 'Full UI/UX & standards audit (29 pages)', '107 findings across 13 areas', 'Scorecard & prioritised roadmap', 'Measured contrast pairs & replacements', 'Proposed design tokens & page inventory'],
+        role: ['Planned the audit: pages, devices, themes and the standards to test against.', 'Measured contrast, type, spacing, headers, status codes and metadata from the live site.', 'Documented each finding with annotated screenshots, severity, effort and a fix.', 'Wrote both reports, the scorecard and a prioritised roadmap for the team.'],
+        chall: [['The free offer says three different things', 'Home says 7-day free trial, the footer says Sign Up Free, and sign-up says Free forever.', 'One offer, everywhere', 'Pick one model, write one sentence and button label, and keep it in a single shared constant.'], ['Main buttons fail contrast in light mode', 'Dark text on indigo is about 2.5:1, below the 4.5:1 WCAG 2.2 minimum.', 'Readable buttons in both themes', 'White text on #4F46E5 (about 6.3:1), defined once as a design token.'], ['No pricing link or proof', 'Pricing is never linked from the home page, and there are no testimonials or real product screenshots.', 'Answer cost and trust on the page', 'Link Pricing everywhere, add real testimonials and back up the privacy claim.'], ['Seven-field sign-up', 'Two name fields, country, confirm password and a referral code, with no Google or GitHub sign-in.', 'Two fields to start', 'Single sign-on first, then email and password; ask the rest during onboarding.'], ['Broken links show the login page', 'Missing URLs return HTTP 200 and the login screen, creating soft 404s.', 'A real 404 page', 'A friendly not-found page that returns status 404 and links back into the site.']],
+        goals: ['Find what stops visitors from signing up.', 'Check the site against WCAG 2.2 AA and Nielsen’s heuristics.', 'Measure contrast, type and spacing from the live site.', 'Rank every issue by severity and effort.'],
+        feat: [['Clear offer', 'Inconsistent'], ['Pricing linked', 'Missing'], ['Social proof', 'Missing'], ['Single sign-on', 'Missing'], ['Mobile menu', 'Missing'], ['Accessible auth fields', 'Present']],
+        swot: [['Clear, outcome-led headline', 'Consistent dark visual style'], ['No shared design tokens', 'Four headers, five primary colours'], ['Pricing, guide and contact pages already exist', 'Single sign-on for an engineering audience'], ['Soft 404s weaken search', 'Privacy rules: DPDP, GDPR, EU AI Act']],
+        finds: ['107 issues: 4 critical, 22 high, 46 medium and 35 low.', 'Most trace back to one cause: separate templates without shared design tokens.', 'The offer, buttons and sign-up form cost sign-ups directly.', 'Overall score 5.0/10 across 13 areas.'],
+        recs: ['Publish one offer sentence on every page.', 'Use white text on primary buttons in both themes.', 'Link Pricing and add real proof.', 'Cut sign-up to email and password plus Google and GitHub.'],
+        needs: [['Clarity', 'Know what is free and what it costs'], ['Trust', 'See that real people use it'], ['Speed', 'Create an account in seconds'], ['Access', 'Read every button in both themes']],
+        vp: [['Track daily work', 'Prove value at review time'], ['Unclear offer', 'Long sign-up form'], ['Confidence to sign up', 'A product that feels launch-ready'], ['One consistent offer', 'A two-field sign-up']],
+        map: [['Home', ['Hero & offer', 'FAQ']], ['Features', ['Work Log', 'Standup', 'Self-Appraisal']], ['Pricing', ['Plans', 'Trial']], ['Help', ['Guide', 'About', 'Contact']], ['Account', ['Sign up', 'Log in']]],
+        flow: ['Land on the home page', 'Understand the offer', 'Check pricing and proof', 'Sign up', 'Start logging work'],
+        flowEnd: 'Account created',
+        stats: [{ v: 107, l: 'findings' }, { v: 16, l: 'pages tested' }, { v: 13, l: 'areas scored' }, { v: 8, l: 'standards used' }],
+        proc: [['Scope', '16 pages, both themes, desktop & mobile'], ['Standards', 'WCAG 2.2, Nielsen, Core Web Vitals, OWASP, DPDP'], ['Measure', 'Contrast, type, spacing and headers from the live site'], ['Evidence', 'Annotated screenshots for every finding'], ['Prioritise', 'Severity, effort and a roadmap'], ['Deliver', 'Top 5 snapshot and full 29-page report']]
+      });
+    }
     return Object.assign(res, {
       platform: platform,
       about1: about1,
@@ -2626,11 +2669,11 @@ class Component extends DCLogic {
       aud: t.aud.map((x) => ({ t: x[0], d: x[1] })),
       scope: L(t.scope),
       chips: L(t.scope.slice(0, 4)),
-      role: L(['UX research, competitor review and mapping user needs.', 'User flows, information architecture and wireframes.', 'High-fidelity UI and interactive prototypes in Figma.', 'Responsive layouts, a reusable component set and developer-ready specs.']),
-      proc: proc.map((x, i) => ({ n: '0' + (i + 1), t: x[0], d: x[1] })),
+      role: t.role ? L(t.role) : L(['UX research, competitor review and mapping user needs.', 'User flows, information architecture and wireframes.', 'High-fidelity UI and interactive prototypes in Figma.', 'Responsive layouts, a reusable component set and developer-ready specs.']),
+      proc: (t.proc || proc).map((x, i) => ({ n: '0' + (i + 1), t: x[0], d: x[1] })),
       chall: t.chall.map((x, i) => ({ n: '0' + (i + 1), c: x[0], cd: x[1], a: x[2], ad: x[3] })),
       resLead: 'This part looks at who uses the ' + what + ', what they want to do, and what they need to know at each step.',
-      stats: [{ v: t.aud.length, l: 'user groups' }, { v: t.map.length, l: 'main menu areas' }, { v: t.flow.length, l: 'steps in the core flow' }, { v: t.scope.length, l: 'deliverables' }],
+      stats: t.stats || [{ v: t.aud.length, l: 'user groups' }, { v: t.map.length, l: 'main menu areas' }, { v: t.flow.length, l: 'steps in the core flow' }, { v: t.scope.length, l: 'deliverables' }],
       goals: L(t.goals),
       feat: t.feat.map((x) => ({ t: x[0], c: x[1] })),
       swot: t.swot.map((x, i) => ({ k: '0' + (i + 1), t: swK[i], items: L(x) })),
@@ -2641,7 +2684,7 @@ class Component extends DCLogic {
       map: t.map.map((x) => ({ t: x[0], items: L(x[1]) })),
       flow: t.flow.map((x, i) => ({ n: 'Step ' + (i + 1), k: i + 1, t: x })),
       flowStart: 'Visitor arrives',
-      flowEnd: (ind.goal || 'Task completed').replace(/\.$/, ''),
+      flowEnd: t.flowEnd || (ind.goal || 'Task completed').replace(/\.$/, ''),
       sw: [{ c: ind.a, n: 'Accent' }, { c: '#16141C', n: 'Ink' }, { c: '#F7F5F0', n: 'Paper' }, { c: '#8C8796', n: 'Muted' }],
       others: others
     });
@@ -2699,7 +2742,7 @@ class Component extends DCLogic {
       };
       Object.assign(cs, this.caseDetail(op));
     }
-    const empty = { name: '', ind: '', type: '', a: '#FFB547', cta: '', hl: '', goal: '', kind: '', headline: '', intro: '', liveLabel: '', steps: [], brief: '', result: '', nextName: '', nextId: '', period: '', flowStart: '', flowEnd: '', tabs: [], tab_ov: true, tab_rs: false, tab_pr: false, tab_ds: false, tab_sc: false, platShort: '', live: '#', shot: '', hasShot: false, noShot: true, liveHost: '', platform: '', about1: '', about2: '', aud: [], scope: [], chips: [], role: [], proc: [], chall: [], resLead: '', stats: [], goals: [], feat: [], swot: [], finds: [], recs: [], needs: [], vp: [], map: [], flow: [], sw: [], others: [] };
+    const empty = { client: '', hasPdf: false, pdfShort: '', pdfFull: '', name: '', ind: '', type: '', a: '#FFB547', cta: '', hl: '', goal: '', kind: '', headline: '', intro: '', liveLabel: '', steps: [], brief: '', result: '', nextName: '', nextId: '', period: '', flowStart: '', flowEnd: '', tabs: [], tab_ov: true, tab_rs: false, tab_pr: false, tab_ds: false, tab_sc: false, platShort: '', live: '#', shot: '', hasShot: false, noShot: true, liveHost: '', platform: '', about1: '', about2: '', aud: [], scope: [], chips: [], role: [], proc: [], chall: [], resLead: '', stats: [], goals: [], feat: [], swot: [], finds: [], recs: [], needs: [], vp: [], map: [], flow: [], sw: [], others: [] };
 
     return {
       phase: s.phase,
@@ -2739,12 +2782,22 @@ class Component extends DCLogic {
       closeResume: () => this.setState({ resume: false }),
       lyDown: (e) => {
         const stg = this.el('ly'); if (!stg || !this._ly) return;
-        const r = stg.getBoundingClientRect();
-        const last = this._ly[this._ly.length - 1];
-        this._lyDrag = true; this._lyMoved = 0;
+        this._lyPress = true; this._lyDrag = false; this._lyMoved = 0;
         this._lyStart = { x: e.clientX, y: e.clientY };
-        this._lyOff = { x: e.clientX - r.left - last.x, y: e.clientY - r.top - last.y };
-        this._lyTx = last.x; this._lyTy = last.y;
+        this._lyPtr = { x: e.clientX, y: e.clientY };
+        clearTimeout(this._lyTimer);
+        /* a long press (about 350 ms, finger still) picks the card up; quick taps and scrolls do nothing */
+        this._lyTimer = setTimeout(() => {
+          if (!this._lyPress) return;
+          const st = this.el('ly'), cd = this.el('lycard'); if (!st || !this._ly) return;
+          const r = st.getBoundingClientRect();
+          const last = this._ly[this._ly.length - 1];
+          this._lyOff = { x: this._lyPtr.x - r.left - last.x, y: this._lyPtr.y - r.top - last.y };
+          this._lyTx = last.x; this._lyTy = last.y;
+          this._lyDrag = true;
+          if (cd) cd.style.touchAction = 'none';
+          if (navigator.vibrate) navigator.vibrate(12);
+        }, 350);
       },
       lyClick: () => {
         if ((this._lyMoved || 0) > 6) { this._lyMoved = 0; return; }
