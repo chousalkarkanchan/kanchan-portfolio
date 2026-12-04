@@ -41,7 +41,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 
 <style>
-body{margin:0;background:#FFFFFF}
+body{margin:0;background:#0B0A10}
 .snd{position:fixed;left:24px;bottom:24px;z-index:1000;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:var(--tx);background:color-mix(in srgb,var(--sf) 82%,transparent);border:1px solid var(--ln);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 14px 30px -14px rgba(0,0,0,.45);transition:transform .35s var(--ease),border-color .3s,opacity .8s 1.4s}
 .snd:hover{transform:scale(1.06);border-color:color-mix(in srgb,#8B6CFF 60%,transparent)}
 .snd>*{grid-area:1/1}
@@ -268,8 +268,8 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
 .nm-pic{position:absolute;left:50%;bottom:calc(100% + 10px);z-index:5;width:150px;height:150px;border-radius:28px;padding:3px;background:conic-gradient(from 0deg,#8B6CFF,#FF4F9A,#FFB547,#8B6CFF);pointer-events:none;opacity:0;transform:translate(-50%,24px) scale(.5) rotate(-12deg);transform-origin:50% 100%;transition:opacity .35s,transform .6s cubic-bezier(.34,1.56,.64,1);box-shadow:0 30px 60px -20px rgba(255,79,154,.45)}
 .nm:hover .nm-pic{opacity:1;transform:translate(-50%,0) scale(1) rotate(-5deg)}
 .nm-in{width:100%;height:100%;border-radius:25px;background:var(--sf);color:var(--mu);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;overflow:hidden;background-size:cover;background-position:center}
-.nm-in{background-image:url(img-cd392e87.jpg);background-size:cover;background-position:50% 35%}
-.pt-in{background-image:url(img-cd392e87.jpg)!important;background-size:cover!important;background-position:50% 30%!important}
+.nm-in{background-image:url(img-cd392e87.webp);background-size:cover;background-position:50% 35%}
+.pt-in{background-image:url(img-cd392e87.webp)!important;background-size:cover!important;background-position:50% 30%!important}
 .pt-shade{position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(transparent,rgba(11,10,16,.75))}
 .pt-tag{color:#FFFFFF!important;z-index:1}
 .pt-in img{display:none}
@@ -291,10 +291,10 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
 @keyframes fxCyc{0%{opacity:0;transform:translateY(100%)}4%,22%{opacity:1;transform:translateY(0)}26%,100%{opacity:0;transform:translateY(-100%)}}
 .fx-ls{position:absolute;left:calc(100% + 12px);top:50%;display:flex;align-items:center;gap:5px;transform:translateY(-50%);white-space:nowrap;font-size:11px;font-weight:600;color:#8B6CFF}
 .fx-ls::before{content:"";width:16px;height:9px;border-left:1px solid currentColor;border-right:1px solid currentColor;background:linear-gradient(currentColor,currentColor) center/100% 1px no-repeat}
-.fx-cur{position:absolute;left:0;top:0;display:flex;align-items:flex-start;animation:fxOrb 10s cubic-bezier(.45,0,.25,1) infinite}
+.fx-cur{position:absolute;inset:0;pointer-events:none;will-change:transform;display:flex;align-items:flex-start;animation:fxOrb 10s cubic-bezier(.45,0,.25,1) infinite}
 .fx-cur svg{display:block;filter:drop-shadow(0 3px 6px rgba(0,0,0,.3))}
 .fx-cur span{margin:14px 0 0 -2px;padding:3px 8px;border-radius:4px 10px 10px 10px;background:#FFB547;color:#16141C;font-size:11px;font-weight:600;white-space:nowrap}
-@keyframes fxOrb{0%,100%{left:102%;top:4%}25%{left:96%;top:72%}50%{left:30%;top:80%}75%{left:70%;top:6%}}
+@keyframes fxOrb{0%,100%{transform:translate(102%,4%)}25%{transform:translate(96%,72%)}50%{transform:translate(30%,80%)}75%{transform:translate(70%,6%)}}
 @media (max-width:760px){.fx-lh,.fx-ls{display:none}.fx-sz{min-width:130px;font-size:10.5px}.fx-cur span{font-size:10px}}
 .rf{transition:opacity 1s var(--ease),transform 1s var(--ease)}
 .root[data-phase="intro"] .rf{opacity:0;transform:translateY(28px)}
@@ -1136,7 +1136,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
 .ly-front{background:#FFFFFF;color:#16141C;padding:12px}
 .ly-front::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) var(--sh,50%),transparent 70%);mix-blend-mode:soft-light}
 .ly-hole{display:block;flex:none;width:46px;height:9px;border-radius:6px;background:#E6E2EC;margin:2px auto 10px;box-shadow:inset 0 1px 2px rgba(0,0,0,.2)}
-.ly-photo{display:block;flex:1;border-radius:12px;background-image:url(img-cd392e87.jpg);background-size:cover;background-position:50% 30%}
+.ly-photo{display:block;flex:1;border-radius:12px;background-image:url(img-cd392e87.webp);background-size:cover;background-position:50% 30%}
 .ly-meta{display:flex;justify-content:space-between;align-items:flex-end;gap:8px;padding:12px 4px 2px;text-align:left}
 .ly-meta b{display:block;font-size:20px;font-weight:700;letter-spacing:-.01em;line-height:1.1}
 .ly-meta small{display:block;margin-top:3px;font-size:12px;color:#6B6676}
@@ -1190,8 +1190,8 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
 .hero .scrollhint.sh2{flex-direction:column;gap:12px;bottom:22px;letter-spacing:0;text-transform:none}
 .sh-t{font-size:11px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--mu);padding-left:.32em}
 .sh-line{position:relative;display:block;width:1px;height:56px;background:var(--ln);overflow:hidden;border-radius:1px}
-.sh-line i{position:absolute;left:0;top:-40%;width:1px;height:40%;background:linear-gradient(transparent,#FF4F9A,#FFB547);animation:shDrop 1.8s cubic-bezier(.65,0,.35,1) infinite}
-@keyframes shDrop{0%{top:-40%}100%{top:100%}}
+.sh-line i{position:absolute;left:0;top:0;width:1px;height:40%;will-change:transform;background:linear-gradient(transparent,#FF4F9A,#FFB547);animation:shDrop 1.8s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes shDrop{0%{transform:translateY(-100%)}100%{transform:translateY(250%)}}
 .sh2:hover .sh-t{color:var(--tx)}
 
 /* ===== header bar (single rounded bar) ===== */
@@ -1430,7 +1430,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
               <sc-for list="{{ind.projects}}" as="p" hint-placeholder-count="3">
                 <button type="button" class="pc" data-cursor="Click to open" onClick="{{p.open}}" onMouseMove="{{spot}}" onMouseLeave="{{unspot}}" aria-label="View case study: {{p.name}}">
                   <span class="pc-shot">
-                    <sc-if value="{{p.hasShot}}" hint-placeholder-val="{{ false }}"><span class="pc-live"><span class="pc-live-v"><img src="{{p.shot}}" alt="{{p.name}} website" loading="lazy"></span></span></sc-if>
+                    <sc-if value="{{p.hasShot}}" hint-placeholder-val="{{ false }}"><span class="pc-live"><span class="pc-live-v"><img src="{{p.thumb}}" alt="{{p.name}} website" loading="lazy" decoding="async"></span></span></sc-if>
                     <sc-if value="{{p.noShot}}" hint-placeholder-val="{{ true }}">
                     <span class="mock" style="--a: {{ind.a}}; --ms: 7.4px">
                       <span class="mock-bar"><i></i><i></i><i></i><span class="mock-url mock-url-e"></span></span>
@@ -1468,7 +1468,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
       <sc-for list="{{allProjects}}" as="t" hint-placeholder-count="15">
         <button type="button" class="ot" data-ot="{{t.i}}" style="--a: {{t.a}}" onClick="{{t.open}}" aria-label="View case study: {{t.name}}" data-cursor="Click to open">
           <span class="ot-in">
-            <sc-if value="{{t.hasShot}}" hint-placeholder-val="{{ false }}"><img class="ot-img" src="{{t.shot}}" alt="" loading="lazy" decoding="async"></sc-if>
+            <sc-if value="{{t.hasShot}}" hint-placeholder-val="{{ false }}"><img class="ot-img" src="{{t.thumb}}" alt="" loading="lazy" decoding="async"></sc-if>
             <sc-if value="{{t.noShot}}" hint-placeholder-val="{{ true }}">
             <span class="mock" style="--a: {{t.a}}; --ms: 5.4px">
               <span class="mock-bar"><i></i><i></i><i></i></span>
@@ -1526,7 +1526,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
       <article class="stk-c" style="--a: #6AAEFF; --i: 0">
         <div class="stk-in">
           <div class="stk-l">
-            <span class="stk-logo"><img src="img-77fdd041.png" alt="Pune University logo" loading="lazy" decoding="async"></span>
+            <span class="stk-logo"><img src="img-77fdd041.webp" alt="Pune University logo" loading="lazy" decoding="async"></span>
             <span class="stk-from">BFA, UI/UX Specialization · Dr. DY Patil College of Applied Arts and Crafts, Pune University<span class="stk-when">2020 – 2024</span></span>
             <h3>Student of the Year 2024</h3>
             <p>Graduated with first class with distinction. Now pursuing an MBA in Sales &amp; Marketing at DY Patil University, Navi Mumbai (2026 – 2027).</p>
@@ -1535,13 +1535,13 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
             <small>Achievements</small>
             <div class="stk-s"><span>Student of the Year 2024</span><span>First class with distinction</span><span>MBA (ongoing)</span></div>
           </div>
-          <figure class="stk-img"><img src="img-fbc7f2b5.jpg" alt="Kanchan receiving the Student of the Year 2024 award at Dr. D Y Patil Educational Complex, Akurdi, Pune" style="object-position: 45% 50%" loading="lazy" decoding="async"></figure>
+          <figure class="stk-img"><img data-src="img-fbc7f2b5.webp" alt="Kanchan receiving the Student of the Year 2024 award at Dr. D Y Patil Educational Complex, Akurdi, Pune" style="object-position: 45% 50%" loading="lazy" decoding="async"></figure>
         </div>
       </article>
       <article class="stk-c" style="--a: #FF7AA8; --i: 1">
         <div class="stk-in">
           <div class="stk-l">
-            <span class="stk-logo"><img src="img-c9fd0300.png" alt="YOUXer institute logo" loading="lazy" decoding="async"></span>
+            <span class="stk-logo"><img src="img-c9fd0300.webp" alt="YOUXer institute logo" loading="lazy" decoding="async"></span>
             <span class="stk-from">Courses &amp; certifications</span>
             <h3>Always learning</h3>
             <p>Completed an 8-month professional UX program at YOUXer institute, Pune, guided by industry experts — plus 10 certifications in UX and generative AI.</p>
@@ -1550,13 +1550,13 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
             <small>Certifications</small>
             <div class="stk-s"><span>Google UX Design</span><span>IBM Generative AI</span><span>Adobe UI/UX Fundamentals</span><span>Microsoft UX Design</span><span>Adobe UX for Social Good</span><span>Outskill Generative AI</span></div>
           </div>
-          <figure class="stk-img"><img src="img-c71db05b.jpg" alt="Kanchan with fellow learners at YOUXer institute" style="object-position: 50% 35%" loading="lazy" decoding="async"></figure>
+          <figure class="stk-img"><img data-src="img-c71db05b.webp" alt="Kanchan with fellow learners at YOUXer institute" style="object-position: 50% 35%" loading="lazy" decoding="async"></figure>
         </div>
       </article>
       <article class="stk-c" style="--a: #3FD0B6; --i: 2">
         <div class="stk-in">
           <div class="stk-l">
-            <span class="stk-logo"><img src="img-d4d98b4b.png" alt="Dr. DY Patil University logo" loading="lazy" decoding="async"></span>
+            <span class="stk-logo"><img src="img-d4d98b4b.webp" alt="Dr. DY Patil University logo" loading="lazy" decoding="async"></span>
             <span class="stk-from">Visual &amp; Graphic Designer · Dr. DY Patil University<span class="stk-when">Jun 2023 – Dec 2024</span></span>
             <h3>Visual communication for events &amp; brand</h3>
             <p>Internship and freelance work: social media creatives, event logos, posters, hoardings and promotional material that kept the brand consistent across digital and print.</p>
@@ -1565,13 +1565,13 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
             <small>Skills gained</small>
             <div class="stk-s"><span>Social media design</span><span>Print design</span><span>Branding</span><span>Event promotion</span></div>
           </div>
-          <figure class="stk-img"><img src="img-78fc8ae7.jpg" alt="Kanchan with the design team at Dr. DY Patil University" loading="lazy" decoding="async"></figure>
+          <figure class="stk-img"><img data-src="img-78fc8ae7.webp" alt="Kanchan with the design team at Dr. DY Patil University" loading="lazy" decoding="async"></figure>
         </div>
       </article>
       <article class="stk-c" style="--a: #FFB547; --i: 3">
         <div class="stk-in">
           <div class="stk-l">
-            <span class="stk-logo"><img src="img-dd8bdcf7.png" alt="PyxTech logo" loading="lazy" decoding="async"></span>
+            <span class="stk-logo"><img src="img-dd8bdcf7.webp" alt="PyxTech logo" loading="lazy" decoding="async"></span>
             <span class="stk-from">UI Designer · PyxTech<span class="stk-when">Sep – Oct 2024</span></span>
             <h3>A responsive corporate website</h3>
             <p>Designed and delivered a fully responsive corporate website, built to international usability standards and consistent across desktops, laptops, tablets and smartphones.</p>
@@ -1580,13 +1580,13 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
             <small>Skills gained</small>
             <div class="stk-s"><span>Responsive design</span><span>Website design</span><span>Usability</span><span>Accessibility</span></div>
           </div>
-          <figure class="stk-img"><img src="img-8c5da2fa.jpg" alt="Kanchan with the PyxTech team" loading="lazy" decoding="async"></figure>
+          <figure class="stk-img"><img data-src="img-8c5da2fa.webp" alt="Kanchan with the PyxTech team" loading="lazy" decoding="async"></figure>
         </div>
       </article>
       <article class="stk-c" style="--a: #FF4F9A; --i: 4">
         <div class="stk-in">
           <div class="stk-l">
-            <span class="stk-logo"><img src="img-38cc07c6.png" alt="Capgemini logo" loading="lazy" decoding="async"></span>
+            <span class="stk-logo"><img src="img-38cc07c6.webp" alt="Capgemini logo" loading="lazy" decoding="async"></span>
             <span class="stk-from">Junior UX Designer · Capgemini, Mumbai<span class="stk-when">Jan – Jun 2025</span></span>
             <h3>A futuristic physical store</h3>
             <p>End-to-end UI/UX for a next-generation retail experience: an inventory dashboard, AR makeup and try-on mirrors, an AI digital concierge, kiosks, and a context-aware mobile app with a chatbot.</p>
@@ -1595,13 +1595,13 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
             <small>Skills gained</small>
             <div class="stk-s"><span>Dashboard design</span><span>AR &amp; kiosk interfaces</span><span>Conversational UI</span><span>Adaptive mobile UX</span><span>Concept ideation</span></div>
           </div>
-          <figure class="stk-img"><img src="img-41f9c8c4.jpg" alt="Kanchan with the UX team at Capgemini" style="object-position: 50% 40%" loading="lazy" decoding="async"></figure>
+          <figure class="stk-img"><img data-src="img-41f9c8c4.webp" alt="Kanchan with the UX team at Capgemini" style="object-position: 50% 40%" loading="lazy" decoding="async"></figure>
         </div>
       </article>
       <article class="stk-c" style="--a: #8B6CFF; --i: 5">
         <div class="stk-in">
           <div class="stk-l">
-            <span class="stk-logo"><img src="img-61b061af.png" alt="Prashanthi Balamandira Trust logo" loading="lazy" decoding="async"></span>
+            <span class="stk-logo"><img src="img-61b061af.webp" alt="Prashanthi Balamandira Trust logo" loading="lazy" decoding="async"></span>
             <span class="stk-from">UI/UX Designer · Prashanthi Balamandira Trust, Bengaluru<span class="stk-when">Jul 2025 – Present</span></span>
             <h3>Donation &amp; music apps for a global audience</h3>
             <p>Designed mobile and web apps in Figma — a global donation app for worldwide donors and a spiritual music platform with Spotify-like features — working closely with developers to keep the experience consistent across platforms.</p>
@@ -1610,7 +1610,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
             <small>Skills gained</small>
             <div class="stk-s"><span>Mobile &amp; web app design</span><span>Donation flows</span><span>Figma</span><span>Design consistency</span><span>Developer collaboration</span></div>
           </div>
-          <figure class="stk-img"><img src="img-0a7fefaf.jpg" alt="Kanchan with the team at Prashanthi Balamandira Trust" style="object-position: 50% 30%" loading="lazy" decoding="async"></figure>
+          <figure class="stk-img"><img data-src="img-0a7fefaf.webp" alt="Kanchan with the team at Prashanthi Balamandira Trust" style="object-position: 50% 30%" loading="lazy" decoding="async"></figure>
         </div>
       </article>
     </div>
@@ -1621,9 +1621,9 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
     <div class="eyebrow" data-reveal="1">Testimonials</div>
     <h2 class="h2" data-reveal="1">What it’s like <span class="serif gt">to work with me.</span></h2>
     <div class="tgrid">
-      <div class="tc" data-reveal="1"><div class="tc-q gt">“</div><blockquote>Working with Kanchan was easy. She asked the right questions, explained her design choices clearly, and turned our ideas into a clean, professional website in no time.</blockquote><div class="tc-p"><img class="tc-av" src="img-3f0cc32f.png" alt="Garima Oza" loading="lazy" decoding="async"><div><b><a class="tc-lnk" href="https://www.linkedin.com/in/garimaoza/" target="_blank" rel="noopener">Garima Oza</a></b><span>Co-Founder &amp; COO, PyxTech · Business website</span></div></div></div>
-      <div class="tc" data-reveal="1"><div class="tc-q gt">“</div><blockquote>We wanted to upgrade our website with a more interactive, futuristic look. Kanchan delivered it in just two days of work and handed over all the files we needed to implement it.</blockquote><div class="tc-p"><img class="tc-av" src="img-33566548.jpg" alt="Vvarsharani Agare" loading="lazy" decoding="async"><div><b><a class="tc-lnk" href="https://www.linkedin.com/in/vvarsharani-agare-8664b019b/" target="_blank" rel="noopener">Vvarsharani Agare</a></b><span>Founder, Digital Techists Consulting LLP · Website redesign</span></div></div></div>
-      <div class="tc" data-reveal="1"><div class="tc-q gt">“</div><blockquote>Kanchan joined Capgemini straight out of college and grew quickly as a UX designer. What stood out most was her eye for usability. She could spot where users might get stuck and explain how a design change could make the experience clearer and easier to use.</blockquote><div class="tc-p"><img class="tc-av" src="img-b3ffcbdb.jpg" alt="Pratibha Sharma" loading="lazy" decoding="async"><div><b><a class="tc-lnk" href="https://www.linkedin.com/in/pratibha-sharma-4998a1b/" target="_blank" rel="noopener">Pratibha Sharma</a></b><span>Vice President, Capgemini</span></div></div></div>
+      <div class="tc" data-reveal="1"><div class="tc-q gt">“</div><blockquote>Working with Kanchan was easy. She asked the right questions, explained her design choices clearly, and turned our ideas into a clean, professional website in no time.</blockquote><div class="tc-p"><img class="tc-av" src="img-3f0cc32f.webp" alt="Garima Oza" loading="lazy" decoding="async"><div><b><a class="tc-lnk" href="https://www.linkedin.com/in/garimaoza/" target="_blank" rel="noopener">Garima Oza</a></b><span>Co-Founder &amp; COO, PyxTech · Business website</span></div></div></div>
+      <div class="tc" data-reveal="1"><div class="tc-q gt">“</div><blockquote>We wanted to upgrade our website with a more interactive, futuristic look. Kanchan delivered it in just two days of work and handed over all the files we needed to implement it.</blockquote><div class="tc-p"><img class="tc-av" src="img-33566548.webp" alt="Vvarsharani Agare" loading="lazy" decoding="async"><div><b><a class="tc-lnk" href="https://www.linkedin.com/in/vvarsharani-agare-8664b019b/" target="_blank" rel="noopener">Vvarsharani Agare</a></b><span>Founder, Digital Techists Consulting LLP · Website redesign</span></div></div></div>
+      <div class="tc" data-reveal="1"><div class="tc-q gt">“</div><blockquote>Kanchan joined Capgemini straight out of college and grew quickly as a UX designer. What stood out most was her eye for usability. She could spot where users might get stuck and explain how a design change could make the experience clearer and easier to use.</blockquote><div class="tc-p"><img class="tc-av" src="img-b3ffcbdb.webp" alt="Pratibha Sharma" loading="lazy" decoding="async"><div><b><a class="tc-lnk" href="https://www.linkedin.com/in/pratibha-sharma-4998a1b/" target="_blank" rel="noopener">Pratibha Sharma</a></b><span>Vice President, Capgemini</span></div></div></div>
     </div>
   </section>
 
@@ -1685,7 +1685,7 @@ a{color:#F4F1EA}a:hover{color:#FFB547}
         </div>
         <div class="rsm-b">
           <div class="rsm-doc">
-            <img class="rsm-img" src="img-6af88708.png" alt="Kanchan's resume — UI/UX Designer" loading="lazy" decoding="async">
+            <img class="rsm-img" src="img-6af88708.webp" alt="Kanchan's resume — UI/UX Designer" loading="lazy" decoding="async">
           </div>
         </div>
       </div>
@@ -1920,33 +1920,33 @@ class Component extends DCLogic {
       { id: 'health', no: '01', name: 'Healthcare & Wellness', goal: 'Find the right service and book a visit.', a: '#3FD0B6', cta: 'Book a visit',
         task: ['Land on the homepage', 'Find the right service', 'Book a visit'],
         projects: [
-          ['physio', 'Physiofit application', 'Client project', 'Recover at home. Ten calm minutes a day.', 'A home physiotherapy companion that guides daily exercise routines with calm, step-by-step sessions. The web demo is free to try, and store listings are coming soon.', 'Mobile app design', 'https://physiofit-tracker.vercel.app/', 'img-e15785f6.jpg', 'Aug 2026 · 3 weeks'],
-          ['owof', 'One World One Family Mission', 'Client project', '62 issues found, ranked and fixed on paper.', 'A UX/UI audit of owofmission.org, a non-profit for free healthcare, education and nutrition. A heuristic evaluation, UI and UX principles review, inconsistency inventory, technical health check and a recommended design system, with annotated screenshots and fixes.', 'UX/UI audit', 'https://owofmission.org/', 'img-79da03ac.jpg', 'Dec 2026 · 2 days'],
-          ['celestia', 'Celestia Smiles', 'Concept project', 'Every smile deserves to be designed with care.', 'A premium orthodontic and aesthetic dental studio site with services, a cost estimate calculator, testimonials and online consultation booking.', 'Dental studio website', 'https://celestia-smiles-tan.vercel.app/', 'img-6ad4ca16.jpg', 'Sep 2026 · 1 week']] },
+          ['physio', 'Physiofit application', 'Client project', 'Recover at home. Ten calm minutes a day.', 'A home physiotherapy companion that guides daily exercise routines with calm, step-by-step sessions. The web demo is free to try, and store listings are coming soon.', 'Mobile app design', 'https://physiofit-tracker.vercel.app/', 'img-e15785f6.webp', 'Aug 2026 · 3 weeks'],
+          ['owof', 'One World One Family Mission', 'Client project', '62 issues found, ranked and fixed on paper.', 'A UX/UI audit of owofmission.org, a non-profit for free healthcare, education and nutrition. A heuristic evaluation, UI and UX principles review, inconsistency inventory, technical health check and a recommended design system, with annotated screenshots and fixes.', 'UX/UI audit', 'https://owofmission.org/', 'img-79da03ac.webp', 'Dec 2026 · 2 days'],
+          ['celestia', 'Celestia Smiles', 'Concept project', 'Every smile deserves to be designed with care.', 'A premium orthodontic and aesthetic dental studio site with services, a cost estimate calculator, testimonials and online consultation booking.', 'Dental studio website', 'https://celestia-smiles-tan.vercel.app/', 'img-6ad4ca16.webp', 'Sep 2026 · 1 week']] },
       { id: 'industrial', no: '02', name: 'Business & Industrial Services', goal: 'Understand the service and request a quote.', a: '#FFB547', cta: 'Request a quote',
         task: ['Land on the homepage', 'Understand the service', 'Request a quote'],
         projects: [
-          ['chousalkar', 'Chousalkar Industries', 'Client project', 'Responsible e-waste management.', 'A website that explains doorstep e-waste pickup and makes scheduling a collection easy.', 'E-waste website', 'https://chousalkarindustries.com/', 'img-c3c1a5b2.jpg', 'Nov 2026 · 1 month'],
-          ['pyxtech', 'PyxTech', 'Client project', 'IT asset circularity, powered by AI.', 'A website for an AI-powered technology company working on IT asset circularity and enterprise modernisation.', 'Technology company website', 'https://www.pyxtech.com/', 'img-c731e333.jpg', 'Sep – Oct 2024'],
-          ['digitaltechists', 'Digital Techists', 'Client project', 'Your digital growth partner.', 'A website for a Pune-based digital marketing agency offering websites, SEO, branding, performance marketing and funnels.', 'Agency website', 'https://digitaltechists.com/', 'img-38504391.jpg', 'Nov 2026 · 1 week']] },
+          ['chousalkar', 'Chousalkar Industries', 'Client project', 'Responsible e-waste management.', 'A website that explains doorstep e-waste pickup and makes scheduling a collection easy.', 'E-waste website', 'https://chousalkarindustries.com/', 'img-c3c1a5b2.webp', 'Nov 2026 · 1 month'],
+          ['pyxtech', 'PyxTech', 'Client project', 'IT asset circularity, powered by AI.', 'A website for an AI-powered technology company working on IT asset circularity and enterprise modernisation.', 'Technology company website', 'https://www.pyxtech.com/', 'img-c731e333.webp', 'Sep – Oct 2024'],
+          ['digitaltechists', 'Digital Techists', 'Client project', 'Your digital growth partner.', 'A website for a Pune-based digital marketing agency offering websites, SEO, branding, performance marketing and funnels.', 'Agency website', 'https://digitaltechists.com/', 'img-38504391.webp', 'Nov 2026 · 1 week']] },
       { id: 'travel', no: '03', name: 'Travel & Hospitality', goal: 'Compare options and make an enquiry.', a: '#6AAEFF', cta: 'Send an enquiry',
         task: ['Land on the homepage', 'Compare options', 'Make an enquiry'],
         projects: [
-          ['tours', 'Travelyaan', 'Case study', 'It’s a big world out there, go explore.', 'A website for Travelyaan, a travel agency offering curated itineraries, speciality tours and customised holidays, with destination search, tour menus and a quick enquiry form.', 'Website design', 'https://www.behance.net/gallery/195774105/Web-Design-Travelling', 'img-d57f66c9.jpg', 'Apr 2024 · 1 week'],
-          ['stillwater', 'Stillwater', 'Concept project', 'Find the right care. Feel like yourself again.', 'A wellness studio website bringing physiotherapy, massage, yoga, counselling and nutrition under one roof, with guided service finding and visit booking.', 'Wellness studio website', 'https://stillwater-wellness-website.vercel.app/', 'img-00720377.jpg', 'Oct 2026 · 1 week'],
-          ['atelier', 'Atelier Nove', 'Concept project', 'Interiors for the way you live.', 'An interior design studio site covering homes, kitchens, workplaces and hospitality, with services, featured projects and a quote request.', 'Interior design studio website', 'https://atelier-nove-website.vercel.app/', 'img-6509d44d.jpg', 'Oct 2026 · 1 week']] },
+          ['tours', 'Travelyaan', 'Case study', 'It’s a big world out there, go explore.', 'A website for Travelyaan, a travel agency offering curated itineraries, speciality tours and customised holidays, with destination search, tour menus and a quick enquiry form.', 'Website design', 'https://www.behance.net/gallery/195774105/Web-Design-Travelling', 'img-d57f66c9.webp', 'Apr 2024 · 1 week'],
+          ['stillwater', 'Stillwater', 'Concept project', 'Find the right care. Feel like yourself again.', 'A wellness studio website bringing physiotherapy, massage, yoga, counselling and nutrition under one roof, with guided service finding and visit booking.', 'Wellness studio website', 'https://stillwater-wellness-website.vercel.app/', 'img-00720377.webp', 'Oct 2026 · 1 week'],
+          ['atelier', 'Atelier Nove', 'Concept project', 'Interiors for the way you live.', 'An interior design studio site covering homes, kitchens, workplaces and hospitality, with services, featured projects and a quote request.', 'Interior design studio website', 'https://atelier-nove-website.vercel.app/', 'img-6509d44d.webp', 'Oct 2026 · 1 week']] },
       { id: 'retail', no: '04', name: 'Retail & Food', goal: 'Browse, choose and order with confidence.', a: '#FF7AA8', cta: 'Order now',
         task: ['Open the app', 'Browse and choose', 'Order with confidence'],
         projects: [
-          ['dabbewala', 'Dabbewala', 'Case study', 'Ghar ka khana, roz.', 'A monthly subscription to a verified home cook within 2 km, for students and young professionals in Pune. One flat price paid on the 1st, daily pick-up, skips before 21:00, and a separate app for the cooks.', 'Mobile app UX case study', 'https://dabbewala-green.vercel.app/', 'img-5d8d9013.jpg', 'Sep 2026 · 2 weeks'],
-          ['foodapp', 'Yummy Food app', 'Case study', 'Order from the food truck, skip the line.', 'A menu and ordering app for an upscale food truck in Pune: browse burgers, sandwiches and cold coffee, customise an order, pay in the app and pick it up without queuing.', 'Mobile app design', 'https://www.behance.net/gallery/205163461/Food-Application-Design', 'img-e550b488.jpg', 'Aug 2024 · 3 weeks'],
-          ['futureretail', 'OMNI smart store', 'Client project', 'The store that knows you.', 'A four-floor smart retail store for electronics, groceries, fashion and beauty, with an app that switches on as you walk in, checkout on every floor, aisle navigation, an AR mirror and smart lockers so you carry no bags.', 'Retail experience design', 'https://omni-store-six.vercel.app/', 'img-debf6182.jpg', 'Jan – Jun 2025']] },
+          ['dabbewala', 'Dabbewala', 'Case study', 'Ghar ka khana, roz.', 'A monthly subscription to a verified home cook within 2 km, for students and young professionals in Pune. One flat price paid on the 1st, daily pick-up, skips before 21:00, and a separate app for the cooks.', 'Mobile app UX case study', 'https://dabbewala-green.vercel.app/', 'img-5d8d9013.webp', 'Sep 2026 · 2 weeks'],
+          ['foodapp', 'Yummy Food app', 'Case study', 'Order from the food truck, skip the line.', 'A menu and ordering app for an upscale food truck in Pune: browse burgers, sandwiches and cold coffee, customise an order, pay in the app and pick it up without queuing.', 'Mobile app design', 'https://www.behance.net/gallery/205163461/Food-Application-Design', 'img-e550b488.webp', 'Aug 2024 · 3 weeks'],
+          ['futureretail', 'OMNI smart store', 'Client project', 'The store that knows you.', 'A four-floor smart retail store for electronics, groceries, fashion and beauty, with an app that switches on as you walk in, checkout on every floor, aisle navigation, an AR mirror and smart lockers so you carry no bags.', 'Retail experience design', 'https://omni-store-six.vercel.app/', 'img-debf6182.webp', 'Jan – Jun 2025']] },
       { id: 'edu', no: '05', name: 'Education & Creative Learning', goal: 'Find the right course and understand how to join.', a: '#B79BFF', cta: 'Join a course',
         task: ['Land on the homepage', 'Find the right course', 'See how to join'],
         projects: [
-          ['sanathana', 'Sanathana Vani', 'Client project', 'Timeless wisdom. Transformative listening.', 'A spiritual audio app and website with 5,000+ hours of discourses, devotional music and meditation across 20+ traditions.', 'Music app & website', 'https://www.sanathanavani.org/', 'img-907faa59.jpg', 'Dec 2025 · 3 weeks'],
-          ['clovizo', 'CLOVIZO UX audit', 'Case study', 'An audit of 107 findings, ranked by severity.', 'A UI/UX, accessibility and web standards audit of clovizo.com, an AI career-productivity platform. I tested 16 pages on desktop and mobile in both themes, then delivered a Top 5 fixes snapshot and a full 29-page report.', 'UX audit', 'https://clovizo.com/', 'img-ad0aab2e.jpg', 'Dec 2026 · 3 days'],
-          ['coaching', 'Side Hustle Atlas', 'Case study', 'Find the side hustle that fits your life.', 'A guide to 107 side hustles built for India. Answer six questions to see your best matches, explore paths by skill, including Gen AI and agentic AI work, and follow one clear step at a time, with realistic earnings and timelines.', 'Learning platform website', 'https://side-hustle-atlas.vercel.app/', 'img-871c33fa.jpg', 'Nov 2026 · 1 week']] }
+          ['sanathana', 'Sanathana Vani', 'Client project', 'Timeless wisdom. Transformative listening.', 'A spiritual audio app and website with 5,000+ hours of discourses, devotional music and meditation across 20+ traditions.', 'Music app & website', 'https://www.sanathanavani.org/', 'img-907faa59.webp', 'Dec 2025 · 3 weeks'],
+          ['clovizo', 'CLOVIZO UX audit', 'Case study', 'An audit of 107 findings, ranked by severity.', 'A UI/UX, accessibility and web standards audit of clovizo.com, an AI career-productivity platform. I tested 16 pages on desktop and mobile in both themes, then delivered a Top 5 fixes snapshot and a full 29-page report.', 'UX audit', 'https://clovizo.com/', 'img-ad0aab2e.webp', 'Dec 2026 · 3 days'],
+          ['coaching', 'Side Hustle Atlas', 'Case study', 'Find the side hustle that fits your life.', 'A guide to 107 side hustles built for India. Answer six questions to see your best matches, explore paths by skill, including Gen AI and agentic AI work, and follow one clear step at a time, with realistic earnings and timelines.', 'Learning platform website', 'https://side-hustle-atlas.vercel.app/', 'img-871c33fa.webp', 'Nov 2026 · 1 week']] }
     ];
     const byId = {};
     const inds = raw.map((ind, k) => {
@@ -1967,7 +1967,7 @@ class Component extends DCLogic {
   }
 
   toggleTheme(e) {
-    const next = (this.state.theme || 'light') === 'light' ? 'dark' : 'light';
+    const next = (this.state.theme || 'dark') === 'light' ? 'dark' : 'light';
     try { localStorage.setItem('kc-theme', next); } catch (err) {}
     const r = e && e.currentTarget ? e.currentTarget.getBoundingClientRect() : null;
     const x = r ? r.left + r.width / 2 : window.innerWidth - 60;
@@ -1988,7 +1988,7 @@ class Component extends DCLogic {
   componentDidMount() {
     let saved = null;
     try { saved = localStorage.getItem('kc-theme'); } catch (e) {}
-    if (saved === 'light' || saved === 'dark') { this.setState({ theme: saved }); this.applyTheme(saved); } else { this.applyTheme('light'); }
+    if (saved === 'light' || saved === 'dark') { this.setState({ theme: saved }); this.applyTheme(saved); } else { this.applyTheme('dark'); }
     const skip = this.props.skipIntro ?? false;
     const dur = Math.max(1000, (this.props.introSeconds ?? 1.8) * 1000);
     if (skip) {
@@ -2085,9 +2085,9 @@ class Component extends DCLogic {
   }
 
   componentWillUnmount() {
-    clearInterval(this._iv); clearInterval(this._clock); clearTimeout(this._t1); clearInterval(this._fade);
+    clearInterval(this._iv); clearInterval(this._clock); clearTimeout(this._t1); clearInterval(this._fade); if (this._rvIO) this._rvIO.disconnect();
     if (this._sndCleanup) this._sndCleanup(); if (this._onVis) document.removeEventListener('visibilitychange', this._onVis);
-    cancelAnimationFrame(this._raf);
+    cancelAnimationFrame(this._raf); if (this._layRO) this._layRO.disconnect();
     window.removeEventListener('mousemove', this._onMove);
     document.removeEventListener('mouseover', this._onOver);
     document.removeEventListener('click', this._onClick);
@@ -2104,6 +2104,11 @@ class Component extends DCLogic {
     let e = this._els[k];
     if (!e || !e.isConnected) { e = document.querySelector('[data-k="' + k + '"]'); this._els[k] = e; }
     return e;
+  }
+
+  thumbOf(u) {
+    // The live build ships a lighter "-sm" copy of each screenshot for small cards.
+    return (u && /\.webp$/.test(u)) ? u.replace(/\.webp$/, '-sm.webp') : u;
   }
 
   initSound() {
@@ -2124,7 +2129,11 @@ class Component extends DCLogic {
     const cleanup = () => evs.forEach((ev) => window.removeEventListener(ev, kick, true));
     this._sndCleanup = cleanup;
     if (pref !== 'off') {
-      this.playSound().catch(() => { evs.forEach((ev) => window.addEventListener(ev, kick, true)); });
+      // Wait until the page and its images have loaded, so the music never competes with first paint.
+      const tryPlay = () => this.playSound().catch(() => { evs.forEach((ev) => window.addEventListener(ev, kick, true)); });
+      const later = () => (window.requestIdleCallback ? requestIdleCallback(tryPlay, { timeout: 2500 }) : setTimeout(tryPlay, 800));
+      evs.forEach((ev) => window.addEventListener(ev, kick, true));
+      if (document.readyState === 'complete') later(); else window.addEventListener('load', later, { once: true });
     }
     this._onVis = () => {
       if (document.hidden) { if (!a.paused) { this._sndWas = true; a.pause(); } }
@@ -2136,7 +2145,6 @@ class Component extends DCLogic {
   playSound() {
     const a = this.el('bgm');
     if (!a) return Promise.reject();
-    if (a.preload !== 'auto') a.preload = 'auto';
     return a.play().then(() => {
       clearInterval(this._fade);
       this._fade = setInterval(() => { a.volume = Math.min(0.35, a.volume + 0.025); if (a.volume >= 0.35) clearInterval(this._fade); }, 60);
@@ -2258,12 +2266,19 @@ class Component extends DCLogic {
     const cl = (v) => (v < 0 ? 0 : v > 1 ? 1 : v);
     const vh0 = window.innerHeight, sy = window.scrollY || 0;
     this._fc = (this._fc || 0) + 1;
-    if (!this._lay || this._fc % 30 === 1 || this._layW !== window.innerWidth || this._layH !== vh0) {
-      const L = {};
-      ['ly', 'hero', 'words', 'hwrap', 'orbit', 'exw', 'steps'].forEach((k) => { const e = this.el(k); if (e) { const r = e.getBoundingClientRect(); L[k] = { t: r.top + sy, b: r.bottom + sy }; } });
-      ['about', 'work', 'process', 'experience', 'testimonials', 'contact'].forEach((k) => { const e = document.getElementById(k); if (e) { const r = e.getBoundingClientRect(); L['#' + k] = { t: r.top + sy, b: r.bottom + sy }; } });
-      this._lay = L; this._layW = window.innerWidth; this._layH = vh0;
+    if (!this._layRO && typeof ResizeObserver !== 'undefined') {
+      this._layRO = new ResizeObserver(() => { this._layDirty = true; });
+      this._layRO.observe(document.documentElement);
+      if (document.body) this._layRO.observe(document.body);
     }
+    if (!this._lay || this._layDirty || (!this._layRO && this._fc % 30 === 1) || this._layW !== window.innerWidth || this._layH !== vh0) {
+      this._layDirty = false;
+      const L = {};
+      ['ly', 'hero', 'tk', 'words', 'hwrap', 'orbit', 'exw', 'steps'].forEach((k) => { const e = this.el(k); if (e) { const r = e.getBoundingClientRect(); L[k] = { t: r.top + sy, b: r.bottom + sy }; } });
+      ['about', 'work', 'process', 'experience', 'testimonials', 'contact'].forEach((k) => { const e = document.getElementById(k); if (e) { const r = e.getBoundingClientRect(); L['#' + k] = { t: r.top + sy, b: r.bottom + sy }; } });
+      this._lay = L; this._layGen = (this._layGen || 0) + 1; this._layW = window.innerWidth; this._layH = vh0;
+    }
+    const rc = (k, e) => { const L = this._lay[k]; if (L && !this._layDirty) return { top: L.t - sy, bottom: L.b - sy, height: Math.max(1, L.b - L.t) }; return e.getBoundingClientRect(); };
     const near = (k, pad) => { const L = this._lay[k]; if (!L) return true; const m = vh0 * (pad == null ? 0.5 : pad); return L.t < sy + vh0 + m && L.b > sy - m; };
     if (near('ly', 0.3)) this.lyStep();
     const tkw = this.el('tk'), tkst = this.el('tkst');
@@ -2271,7 +2286,7 @@ class Component extends DCLogic {
       const sth = Math.min(window.innerHeight, 1000);
       if (this._tkh !== sth) { tkst.style.height = sth + 'px'; tkw.style.height = Math.round(sth * 1.35) + 'px'; this._tkh = sth; }
       const H = sth;
-      const r = tkw.getBoundingClientRect();
+      const r = rc('tk', tkw);
       const pp = cl((sth - r.top) / (sth * 3.4));
       const ttl = tkst.querySelector('.tk-h');
       if (ttl) { const tv = cl((sth - r.top) / (sth * 0.6)); ttl.style.opacity = tv.toFixed(3); ttl.style.transform = 'translate(-50%,-50%) scale(' + (0.9 + tv * 0.1).toFixed(3) + ')'; }
@@ -2317,7 +2332,8 @@ class Component extends DCLogic {
     this._my += (this._tmy - this._my) * 0.07;
     const hero = this.el('hero');
     if (hero) {
-      const r = near('hero', 0.1) ? hero.getBoundingClientRect() : { top: 0, left: 0, bottom: 0, height: 1 };
+      const hL = this._lay.hero;
+      const r = (near('hero', 0.1) && hL) ? { top: hL.t - sy, left: 0, bottom: hL.b - sy, height: Math.max(1, hL.b - hL.t) } : (near('hero', 0.1) ? hero.getBoundingClientRect() : { top: 0, left: 0, bottom: 0, height: 1 });
       const hh = Math.max(560, Math.min(vh, 1100));
       if (this._hh !== hh) { hero.style.height = hh + 'px'; this._hh = hh; }
       if (near('hero', 0.1)) {
@@ -2335,7 +2351,7 @@ class Component extends DCLogic {
 
     const wd = this.el('words');
     if (wd && near('words', 0.2)) {
-      const r = wd.getBoundingClientRect();
+      const r = rc('words', wd);
       wd.style.setProperty('--p', cl((st * 0.82 - r.top) / (r.height + st * 0.3)).toFixed(3));
     }
 
@@ -2345,7 +2361,7 @@ class Component extends DCLogic {
     } else if (wrap && sticky && track) {
       this._mob = false;
       if (this._sh !== st) { sticky.style.height = st + 'px'; this._sh = st; }
-      if (this._dist == null || this._fc % 30 === 1 || this._distW !== vw) {
+      if (this._dist == null || this._distG !== this._layGen || this._distW !== vw) { this._distG = this._layGen;
         this._dist = Math.max(0, track.scrollWidth - sticky.clientWidth); this._distW = vw;
         this._pnl = Array.from(track.querySelectorAll('[data-panel]')).map((pn) => ({ el: pn, l: pn.offsetLeft, w: pn.offsetWidth, n: +pn.getAttribute('data-panel') || 0 }));
         this._tl0 = sticky.getBoundingClientRect().left + track.offsetLeft;
@@ -2354,12 +2370,12 @@ class Component extends DCLogic {
       const sd = Math.max(1, dist * 0.6);
       const h = Math.round(sd + st);
       if (this._wh !== h) { wrap.style.height = h + 'px'; this._wh = h; }
-      if (this._ph == null || this._fc % 30 === 1) {
+      if (this._ph == null || this._phG !== this._layGen) { this._phG = this._layGen;
         const ph = Math.max(320, Math.min(720, track.clientHeight - 24));
         if (this._ph !== ph) { track.style.setProperty('--ph', ph + 'px'); this._ph = ph; }
       }
       if (near('hwrap', 0.25)) {
-      const r = wrap.getBoundingClientRect();
+      const r = rc('hwrap', wrap);
       const p = dist ? cl(-r.top / sd) : 0;
       const target = -p * dist;
       if (this._htx === undefined || this._hFar) this._htx = target;
@@ -2382,7 +2398,7 @@ class Component extends DCLogic {
     if (orb && ost) {
       if (this._osh !== st) { ost.style.height = st + 'px'; orb.style.height = Math.round(st * 1.6) + 'px'; this._osh = st; }
       if (near('orbit', 0.2)) {
-      const r = orb.getBoundingClientRect();
+      const r = rc('orbit', orb);
       const g = cl((vh - r.top) / (vh + st * 0.55));
       const e = 1 - Math.pow(1 - g, 3);
       ost.style.setProperty('--g', e.toFixed(3));
@@ -2425,12 +2441,13 @@ class Component extends DCLogic {
         this._exsh = st;
       }
       const off = mob ? 10 : 16;
-      if (this._areaH == null || this._fc % 30 === 1) this._areaH = stk.clientHeight;
+      if (this._areaH == null || this._arG !== this._layGen) { this._areaH = stk.clientHeight; this._arG = this._layGen; }
       const areaH = this._areaH;
       const cmax = Math.max(200, areaH - (n - 1) * off);
       if (this._cmax !== cmax) { stk.style.setProperty('--cmax', cmax + 'px'); this._cmax = cmax; }
       const fitKey = cmax + '|' + vw;
-      if (this._fitKey !== fitKey || ((this._rvc || 0) < 400 && (this._rvc || 0) % 25 === 0)) {
+      if (this._fitKey !== fitKey || this._fitG !== this._layGen) {
+        this._fitG = this._layGen;
         this._fitKey = fitKey;
         stk.style.removeProperty('--ceq');
         cs.forEach((c) => {
@@ -2449,10 +2466,11 @@ class Component extends DCLogic {
         cs.forEach((c) => { const im = c.querySelector('.stk-img'); const inn = c.firstElementChild; if (!im || !inn) return; im.classList.remove('stk-hide'); inn.classList.remove('noimg'); const ih = im.getBoundingClientRect().height; const two = getComputedStyle(inn).gridTemplateAreas.indexOf('"l i"') >= 0; if (!two && ih < 96) { im.classList.add('stk-hide'); inn.classList.add('noimg'); } });
         this._exMax = Math.min(eq, cmax);
       }
+      if (!this._exImg && near('exw', 1.5)) { this._exImg = true; exw.querySelectorAll('img[data-src]').forEach((im) => { im.src = im.getAttribute('data-src'); }); }
       if (near('exw', 0.2)) {
       const maxH = this._exMax || cmax;
       const y0 = Math.max(0, (areaH - maxH - (n - 1) * off) / 2);
-      const r = exw.getBoundingClientRect();
+      const r = rc('exw', exw);
       const p = n > 1 ? cl(-r.top / ((n - 1) * per)) : 1;
       const f = p * (n - 1);
       cs.forEach((c, i) => {
@@ -2475,9 +2493,13 @@ class Component extends DCLogic {
     }
     this._rvc = (this._rvc || 0) + 1;
     if (this._rvc % 20 === 0) {
+      // Reveal-on-scroll via IntersectionObserver: no layout reads inside the animation frame.
+      if (!this._rvIO && typeof IntersectionObserver !== 'undefined') {
+        this._rvIO = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); this._rvIO.unobserve(e.target); } }), { rootMargin: '0px 0px -5% 0px' });
+      }
       document.querySelectorAll('[data-reveal]:not(.in)').forEach((nd) => {
-        const rr = nd.getBoundingClientRect();
-        if (rr.top < vh * 0.95 && rr.bottom > 0) nd.classList.add('in');
+        if (this._rvIO) { if (!nd._rvo) { nd._rvo = true; this._rvIO.observe(nd); } }
+        else { const rr = nd.getBoundingClientRect(); if (rr.top < vh * 0.95 && rr.bottom > 0) nd.classList.add('in'); }
       });
     }
     const tl = this.el('tl');
@@ -2486,8 +2508,9 @@ class Component extends DCLogic {
       const tp = cl((st * 0.6 - r.top) / Math.max(1, r.height));
       tl.style.setProperty('--tp', tp.toFixed(3));
       const fy = 16 + tp * (r.height - 32);
-      tl.querySelectorAll('.tl-i').forEach((it) => {
-        const lit = it.offsetTop + 19 <= fy + 1;
+      if (!this._tlOff || this._tlG !== this._layGen) { this._tlOff = Array.from(tl.querySelectorAll('.tl-i')).map((e) => [e, e.offsetTop]); this._tlG = this._layGen; }
+      this._tlOff.forEach(([it, ot]) => {
+        const lit = ot + 19 <= fy + 1;
         if (lit !== it.classList.contains('lit')) it.classList.toggle('lit', lit);
       });
     }
@@ -2511,12 +2534,13 @@ class Component extends DCLogic {
 
     const sp = this.el('steps');
     if (sp && near('steps', 0.2)) {
-      const r = sp.getBoundingClientRect();
+      const r = rc('steps', sp);
       const spp = cl((st * 0.6 - r.top) / Math.max(1, r.height));
       sp.style.setProperty('--sp', spp.toFixed(3));
       const fillY = 20 + spp * (r.height - 40);
-      sp.querySelectorAll('.step').forEach((stEl) => {
-        const lit = stEl.offsetTop + 51 <= fillY + 1;
+      if (!this._spOff || this._spG !== this._layGen) { this._spOff = Array.from(sp.querySelectorAll('.step')).map((e) => [e, e.offsetTop]); this._spG = this._layGen; }
+      this._spOff.forEach(([stEl, ot]) => {
+        const lit = ot + 51 <= fillY + 1;
         if (lit !== stEl.classList.contains('lit')) stEl.classList.toggle('lit', lit);
       });
     }
@@ -2761,7 +2785,7 @@ class Component extends DCLogic {
       res.intro = 'A UI/UX, accessibility and web standards audit of clovizo.com, delivered as a quick Top 5 fixes snapshot and a full report.';
       res.liveLabel = 'Visit clovizo.com';
       res.platShort = 'Web audit · Desktop & mobile';
-      Object.assign(res, { hasPdfA: true, pdfALabel: 'View top 5 fixes', openPdfA: () => this.openDoc('CLOVIZO · Top 5 UX fixes', 'Top 5 UX fixes', ['img-0f846c16.jpg', 'img-8b6b18c5.jpg']), hasPdfB: true, pdfBLabel: 'View full audit', openPdfB: () => this.openDoc('CLOVIZO · Full UI/UX audit', 'Full UI/UX audit', ['img-f9c2fb4b.jpg', 'img-d6363f62.jpg', 'img-a8aee3e3.jpg', 'img-a2b3c6c9.jpg', 'img-fe63d0eb.jpg', 'img-47904523.jpg', 'img-84573329.jpg', 'img-48c25313.jpg']) });
+      Object.assign(res, { hasPdfA: true, pdfALabel: 'View top 5 fixes', openPdfA: () => this.openDoc('CLOVIZO · Top 5 UX fixes', 'Top 5 UX fixes', ['img-0f846c16.webp', 'img-8b6b18c5.webp']), hasPdfB: true, pdfBLabel: 'View full audit', openPdfB: () => this.openDoc('CLOVIZO · Full UI/UX audit', 'Full UI/UX audit', ['img-f9c2fb4b.webp', 'img-d6363f62.webp', 'img-a8aee3e3.webp', 'img-a2b3c6c9.webp', 'img-fe63d0eb.webp', 'img-47904523.webp', 'img-84573329.webp', 'img-48c25313.webp']) });
       res.result = 'Two deliverables. A 7-page Top 5 fixes snapshot covering the quickest wins, and a 29-page full audit with 107 findings (4 critical, 22 high, 46 medium, 35 low), an overall score of 5.0/10, a scorecard for 13 areas, a prioritised roadmap, measured contrast replacements, proposed design tokens and a page inventory. Every finding has evidence from the live site, the standard it breaks and a concrete fix.';
       t = Object.assign({}, t, {
         about2: 'I reviewed the site the way a visitor would and then measured it: Home, the Work Log, Standup, Self-Appraisal, Appraisal Document and Salary Justification tools, Pricing, Guide, About, Contact, Privacy, Terms, Sign up, Log in, Forgot password and a missing URL. Desktop at 1536 px, mobile at 390 px with reflow checks at 320 and 360 px, in dark and light themes.',
@@ -2787,7 +2811,7 @@ class Component extends DCLogic {
     if (op.id === 'owof') {
       res.intro = 'A UX/UI audit of the One World One Family Mission website, delivered as a 52-page report with annotated screenshots, fixes and a roadmap.';
       res.platShort = 'Web audit · Desktop & mobile';
-      Object.assign(res, { hasPdfA: true, pdfALabel: 'View audit report', openPdfA: () => this.openDoc('One World One Family Mission · UX/UI audit', 'UX/UI audit report', ['img-62e8e3d2.jpg', 'img-d5c7d93d.jpg', 'img-861d0a06.jpg', 'img-a41fdd44.jpg', 'img-69c1978a.jpg', 'img-559d25b6.jpg', 'img-122839e9.jpg', 'img-20321099.jpg', 'img-24ec21ec.jpg', 'img-e08c743d.jpg', 'img-e1e190eb.jpg', 'img-7c73acec.jpg', 'img-ac9dd86e.jpg']) });
+      Object.assign(res, { hasPdfA: true, pdfALabel: 'View audit report', openPdfA: () => this.openDoc('One World One Family Mission · UX/UI audit', 'UX/UI audit report', ['img-62e8e3d2.webp', 'img-d5c7d93d.webp', 'img-861d0a06.webp', 'img-a41fdd44.webp', 'img-69c1978a.webp', 'img-559d25b6.webp', 'img-122839e9.webp', 'img-20321099.webp', 'img-24ec21ec.webp', 'img-e08c743d.webp', 'img-e1e190eb.webp', 'img-7c73acec.webp', 'img-ac9dd86e.webp']) });
       res.result = 'A 52-page audit report with 62 numbered issues (4 critical, 11 high, 32 medium, 15 low), each marked on an annotated screenshot with its severity, why it matters and a concrete fix. It includes a website health scorecard across 14 areas (overall 4.4/10), measured performance, SEO, accessibility and security parameters, a top 10 priority list, a recommended design system built on the site’s existing Bricks Builder and Automatic.css setup, a six-week fix roadmap and success metrics to track.';
       t = Object.assign({}, t, {
         about2: 'I walked through each key page in Chrome at desktop size (1150 × 730) and in a 390 px mobile frame: Home, Health for All, Volunteer and its form, News & Resources, Our Founder, the 404 page, the donation site (donate.owofmission.org), the mega menus and the mobile homepage and menu. Screenshots were captured live, and headings, images, links, fonts, colours, contrast, timing and headers were read in the browser.',
@@ -2887,7 +2911,7 @@ class Component extends DCLogic {
     const industries = d.inds.map((ind) => Object.assign({}, ind, {
       cols: ind.projects.length,
       projects: ind.projects.map((p, j) => ({
-        shot: p.shot, hasShot: !!p.shot, noShot: !p.shot,
+        shot: p.shot, thumb: this.thumbOf(p.shot), hasShot: !!p.shot, noShot: !p.shot,
         num: 'Project 0' + (j + 1), id: p.id, name: p.name, type: p.type, hl: p.hl, brief: p.brief,
         typeClass: p.type !== 'Concept project' ? 'pc-type client' : 'pc-type',
         open: () => this.openCase(p.id)
@@ -2956,12 +2980,12 @@ class Component extends DCLogic {
         const order = []; let ri = 0;
         rest.forEach((x, k) => { if (k % step === 0 && ri < real.length) order.push(real[ri++]); order.push(x); });
         while (ri < real.length) order.push(real[ri++]);
-        order.forEach((x) => out.push({ i: out.length, name: x.p.name, hl: x.p.hl, a: x.a, shot: x.p.shot, hasShot: !!x.p.shot, noShot: !x.p.shot, open: () => this.openCase(x.p.id) }));
+        order.forEach((x) => out.push({ i: out.length, name: x.p.name, hl: x.p.hl, a: x.a, shot: x.p.shot, thumb: this.thumbOf(x.p.shot), hasShot: !!x.p.shot, noShot: !x.p.shot, open: () => this.openCase(x.p.id) }));
         return out;
       })(),
       orbOn: () => { this._ohover = true; },
       orbOff: () => { this._ohover = false; },
-      theme: s.theme || 'light',
+      theme: s.theme || 'dark',
       themeLabel: (s.theme || 'light') === 'light' ? 'Switch to dark mode' : 'Switch to light mode',
       themeCursor: (s.theme || 'light') === 'light' ? 'Dark' : 'Light',
       toggleTheme: (e) => this.toggleTheme(e),
